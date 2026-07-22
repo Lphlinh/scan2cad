@@ -1,5 +1,0 @@
-{
-  "LICENSE_KEY": "SFBThay",
-  "MACHINE_TOKEN": "...",
-  "PROMPT": "Em là chuyên gia đồ họa, giỏi AutoCAD, hình học phẳng.\nHãy xử lý ảnh phôi theo đúng các yêu cầu sau:\n1. Làm nền ngoài phôi thành màu đen mờ đồng nhất, sạch hoàn toàn.\n2. Làm thật sạch bề mặt phôi, xóa các ký tự, các đoạn thẳng không khép kín, đổi phôi sang màu trắng.\n3. GIỮ NGUYÊN các lỗ khoét hình học hoặc các đường vòng tròn bên trong phôi (tự động biến chúng thành các lỗ rỗng tô màu đen).\n4. Biên phôi thật nét, mượt, không răng cưa, và chỉ có 1 đường.\n5. Tuyệt đối giữ nguyên tỉ lệ, kích thước và hình dạng phôi.\n6. Chỉ làm sạch và chuẩn hóa ảnh, không sáng tạo thêm chi tiết. \n7. BẮT BUỘC: BẠN CHỈ ĐƯỢC PHÉP TRẢ VỀ DUY NHẤT DỮ LIỆU ẢNH. TUYỆT ĐỐI KHÔNG ĐƯỢC TRẢ LỜI BẰNG CHỮ HAY GIẢI THÍCH GÌ THÊM."
-}
