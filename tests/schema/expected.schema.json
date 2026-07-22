@@ -1,0 +1,145 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://scan2cad.local/schemas/expected.schema.json",
+  "title": "Scan2CAD Golden Dataset Expected Geometry",
+  "type": "object",
+  "additionalProperties": true,
+  "required": [
+    "version",
+    "scale",
+    "outer",
+    "circles",
+    "arcs",
+    "lines",
+    "polygons",
+    "metadata"
+  ],
+  "properties": {
+    "version": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "scale": {
+      "type": "object",
+      "additionalProperties": true,
+      "required": ["unit"],
+      "properties": {
+        "unit": {
+          "type": "string",
+          "const": "mm"
+        },
+        "pixels_per_unit": {
+          "type": ["number", "null"],
+          "exclusiveMinimum": 0
+        },
+        "markers": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": true,
+            "properties": {
+              "cx": {"type": "number"},
+              "cy": {"type": "number"},
+              "r": {"type": "number", "exclusiveMinimum": 0},
+              "label": {"type": "string"}
+            }
+          }
+        }
+      }
+    },
+    "outer": {
+      "type": "object",
+      "additionalProperties": true,
+      "properties": {
+        "type": {"type": "string"},
+        "points": {
+          "type": "array",
+          "items": {"$ref": "#/$defs/point"}
+        }
+      }
+    },
+    "circles": {
+      "type": "array",
+      "items": {"$ref": "#/$defs/circle"}
+    },
+    "arcs": {
+      "type": "array",
+      "items": {"$ref": "#/$defs/arc"}
+    },
+    "lines": {
+      "type": "array",
+      "items": {"$ref": "#/$defs/line"}
+    },
+    "polygons": {
+      "type": "array",
+      "items": {"$ref": "#/$defs/polygon"}
+    },
+    "metadata": {
+      "type": "object",
+      "additionalProperties": true
+    }
+  },
+  "$defs": {
+    "point": {
+      "type": "array",
+      "prefixItems": [
+        {"type": "number"},
+        {"type": "number"}
+      ],
+      "minItems": 2,
+      "maxItems": 2
+    },
+    "circle": {
+      "type": "object",
+      "additionalProperties": true,
+      "required": ["cx", "cy", "r"],
+      "properties": {
+        "id": {"type": "string"},
+        "cx": {"type": "number"},
+        "cy": {"type": "number"},
+        "r": {"type": "number", "exclusiveMinimum": 0},
+        "layer": {"type": "string"},
+        "tolerance": {"type": "number", "minimum": 0}
+      }
+    },
+    "arc": {
+      "type": "object",
+      "additionalProperties": true,
+      "required": ["cx", "cy", "r", "start_angle", "end_angle"],
+      "properties": {
+        "id": {"type": "string"},
+        "cx": {"type": "number"},
+        "cy": {"type": "number"},
+        "r": {"type": "number", "exclusiveMinimum": 0},
+        "start_angle": {"type": "number"},
+        "end_angle": {"type": "number"},
+        "layer": {"type": "string"}
+      }
+    },
+    "line": {
+      "type": "object",
+      "additionalProperties": true,
+      "required": ["start", "end"],
+      "properties": {
+        "id": {"type": "string"},
+        "start": {"$ref": "#/$defs/point"},
+        "end": {"$ref": "#/$defs/point"},
+        "length": {"type": "number", "minimum": 0},
+        "layer": {"type": "string"}
+      }
+    },
+    "polygon": {
+      "type": "object",
+      "additionalProperties": true,
+      "required": ["points"],
+      "properties": {
+        "id": {"type": "string"},
+        "points": {
+          "type": "array",
+          "items": {"$ref": "#/$defs/point"}
+        },
+        "layer": {"type": "string"}
+      }
+    }
+  }
+}

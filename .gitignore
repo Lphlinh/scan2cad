@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+.env
+output/
+samples/cleaned/
+samples/dxf/
+*.log
+build/ 
+dist/ 
+*.exe 
+*.bak 
+*.dwg 
+.agents/ 

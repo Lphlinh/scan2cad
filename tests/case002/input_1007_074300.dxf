@@ -1,0 +1,13310 @@
+  0
+SECTION
+  2
+HEADER
+  9
+$ACADVER
+  1
+AC1024
+  9
+$ACADMAINTVER
+ 70
+6
+  9
+$DWGCODEPAGE
+  3
+ANSI_1252
+  9
+$LASTSAVEDBY
+  1
+ezdxf
+  9
+$INSBASE
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+  9
+$EXTMIN
+ 10
+1e+20
+ 20
+1e+20
+ 30
+1e+20
+  9
+$EXTMAX
+ 10
+-1e+20
+ 20
+-1e+20
+ 30
+-1e+20
+  9
+$LIMMIN
+ 10
+0.0
+ 20
+0.0
+  9
+$LIMMAX
+ 10
+420.0
+ 20
+297.0
+  9
+$ORTHOMODE
+ 70
+0
+  9
+$REGENMODE
+ 70
+1
+  9
+$FILLMODE
+ 70
+1
+  9
+$QTEXTMODE
+ 70
+0
+  9
+$MIRRTEXT
+ 70
+1
+  9
+$LTSCALE
+ 40
+1.0
+  9
+$ATTMODE
+ 70
+1
+  9
+$TEXTSIZE
+ 40
+2.5
+  9
+$TRACEWID
+ 40
+1.0
+  9
+$TEXTSTYLE
+  7
+Standard
+  9
+$CLAYER
+  8
+0
+  9
+$CELTYPE
+  6
+ByLayer
+  9
+$CECOLOR
+ 62
+256
+  9
+$CELTSCALE
+ 40
+1.0
+  9
+$DISPSILH
+ 70
+0
+  9
+$DIMSCALE
+ 40
+1.0
+  9
+$DIMASZ
+ 40
+2.5
+  9
+$DIMEXO
+ 40
+0.625
+  9
+$DIMDLI
+ 40
+3.75
+  9
+$DIMRND
+ 40
+0.0
+  9
+$DIMDLE
+ 40
+0.0
+  9
+$DIMEXE
+ 40
+1.25
+  9
+$DIMTP
+ 40
+0.0
+  9
+$DIMTM
+ 40
+0.0
+  9
+$DIMTXT
+ 40
+2.5
+  9
+$DIMCEN
+ 40
+2.5
+  9
+$DIMTSZ
+ 40
+0.0
+  9
+$DIMTOL
+ 70
+0
+  9
+$DIMLIM
+ 70
+0
+  9
+$DIMTIH
+ 70
+0
+  9
+$DIMTOH
+ 70
+0
+  9
+$DIMSE1
+ 70
+0
+  9
+$DIMSE2
+ 70
+0
+  9
+$DIMTAD
+ 70
+1
+  9
+$DIMZIN
+ 70
+8
+  9
+$DIMBLK
+  1
+
+  9
+$DIMASO
+ 70
+1
+  9
+$DIMSHO
+ 70
+1
+  9
+$DIMPOST
+  1
+
+  9
+$DIMAPOST
+  1
+
+  9
+$DIMALT
+ 70
+0
+  9
+$DIMALTD
+ 70
+3
+  9
+$DIMALTF
+ 40
+0.03937007874
+  9
+$DIMLFAC
+ 40
+1.0
+  9
+$DIMTOFL
+ 70
+1
+  9
+$DIMTVP
+ 40
+0.0
+  9
+$DIMTIX
+ 70
+0
+  9
+$DIMSOXD
+ 70
+0
+  9
+$DIMSAH
+ 70
+0
+  9
+$DIMBLK1
+  1
+
+  9
+$DIMBLK2
+  1
+
+  9
+$DIMSTYLE
+  2
+ISO-25
+  9
+$DIMCLRD
+ 70
+0
+  9
+$DIMCLRE
+ 70
+0
+  9
+$DIMCLRT
+ 70
+0
+  9
+$DIMTFAC
+ 40
+1.0
+  9
+$DIMGAP
+ 40
+0.625
+  9
+$DIMJUST
+ 70
+0
+  9
+$DIMSD1
+ 70
+0
+  9
+$DIMSD2
+ 70
+0
+  9
+$DIMTOLJ
+ 70
+0
+  9
+$DIMTZIN
+ 70
+8
+  9
+$DIMALTZ
+ 70
+0
+  9
+$DIMALTTZ
+ 70
+0
+  9
+$DIMUPT
+ 70
+0
+  9
+$DIMDEC
+ 70
+2
+  9
+$DIMTDEC
+ 70
+2
+  9
+$DIMALTU
+ 70
+2
+  9
+$DIMALTTD
+ 70
+3
+  9
+$DIMTXSTY
+  7
+Standard
+  9
+$DIMAUNIT
+ 70
+0
+  9
+$DIMADEC
+ 70
+0
+  9
+$DIMALTRND
+ 40
+0.0
+  9
+$DIMAZIN
+ 70
+0
+  9
+$DIMDSEP
+ 70
+44
+  9
+$DIMATFIT
+ 70
+3
+  9
+$DIMFRAC
+ 70
+0
+  9
+$DIMLDRBLK
+  1
+
+  9
+$DIMLUNIT
+ 70
+2
+  9
+$DIMLWD
+ 70
+-2
+  9
+$DIMLWE
+ 70
+-2
+  9
+$DIMTMOVE
+ 70
+0
+  9
+$DIMFXL
+ 40
+1.0
+  9
+$DIMFXLON
+ 70
+0
+  9
+$DIMJOGANG
+ 40
+0.785398163397
+  9
+$DIMTFILL
+ 70
+0
+  9
+$DIMTFILLCLR
+ 70
+0
+  9
+$DIMARCSYM
+ 70
+0
+  9
+$DIMLTYPE
+  6
+
+  9
+$DIMLTEX1
+  6
+
+  9
+$DIMLTEX2
+  6
+
+  9
+$DIMTXTDIRECTION
+ 70
+0
+  9
+$LUNITS
+ 70
+2
+  9
+$LUPREC
+ 70
+4
+  9
+$SKETCHINC
+ 40
+1.0
+  9
+$FILLETRAD
+ 40
+10.0
+  9
+$AUNITS
+ 70
+0
+  9
+$AUPREC
+ 70
+2
+  9
+$MENU
+  1
+.
+  9
+$ELEVATION
+ 40
+0.0
+  9
+$PELEVATION
+ 40
+0.0
+  9
+$THICKNESS
+ 40
+0.0
+  9
+$LIMCHECK
+ 70
+0
+  9
+$CHAMFERA
+ 40
+0.0
+  9
+$CHAMFERB
+ 40
+0.0
+  9
+$CHAMFERC
+ 40
+0.0
+  9
+$CHAMFERD
+ 40
+0.0
+  9
+$SKPOLY
+ 70
+0
+  9
+$TDCREATE
+ 40
+2461232.3215625
+  9
+$TDUCREATE
+ 40
+2458532.153996898
+  9
+$TDUPDATE
+ 40
+2461232.321574074
+  9
+$TDUUPDATE
+ 40
+2458532.1544311
+  9
+$TDINDWG
+ 40
+0.0
+  9
+$TDUSRTIMER
+ 40
+0.0
+  9
+$USRTIMER
+ 70
+1
+  9
+$ANGBASE
+ 50
+0.0
+  9
+$ANGDIR
+ 70
+0
+  9
+$PDMODE
+ 70
+0
+  9
+$PDSIZE
+ 40
+0.0
+  9
+$PLINEWID
+ 40
+0.0
+  9
+$SPLFRAME
+ 70
+0
+  9
+$SPLINETYPE
+ 70
+6
+  9
+$SPLINESEGS
+ 70
+8
+  9
+$HANDSEED
+  5
+1E6
+  9
+$SURFTAB1
+ 70
+6
+  9
+$SURFTAB2
+ 70
+6
+  9
+$SURFTYPE
+ 70
+6
+  9
+$SURFU
+ 70
+6
+  9
+$SURFV
+ 70
+6
+  9
+$UCSBASE
+  2
+
+  9
+$UCSNAME
+  2
+
+  9
+$UCSORG
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+  9
+$UCSXDIR
+ 10
+1.0
+ 20
+0.0
+ 30
+0.0
+  9
+$UCSYDIR
+ 10
+0.0
+ 20
+1.0
+ 30
+0.0
+  9
+$UCSORTHOREF
+  2
+
+  9
+$UCSORTHOVIEW
+ 70
+0
+  9
+$UCSORGTOP
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+  9
+$UCSORGBOTTOM
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+  9
+$UCSORGLEFT
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+  9
+$UCSORGRIGHT
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+  9
+$UCSORGFRONT
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+  9
+$UCSORGBACK
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+  9
+$PUCSBASE
+  2
+
+  9
+$PUCSNAME
+  2
+
+  9
+$PUCSORG
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+  9
+$PUCSXDIR
+ 10
+1.0
+ 20
+0.0
+ 30
+0.0
+  9
+$PUCSYDIR
+ 10
+0.0
+ 20
+1.0
+ 30
+0.0
+  9
+$PUCSORTHOREF
+  2
+
+  9
+$PUCSORTHOVIEW
+ 70
+0
+  9
+$PUCSORGTOP
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+  9
+$PUCSORGBOTTOM
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+  9
+$PUCSORGLEFT
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+  9
+$PUCSORGRIGHT
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+  9
+$PUCSORGFRONT
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+  9
+$PUCSORGBACK
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+  9
+$USERI1
+ 70
+0
+  9
+$USERI2
+ 70
+0
+  9
+$USERI3
+ 70
+0
+  9
+$USERI4
+ 70
+0
+  9
+$USERI5
+ 70
+0
+  9
+$USERR1
+ 40
+0.0
+  9
+$USERR2
+ 40
+0.0
+  9
+$USERR3
+ 40
+0.0
+  9
+$USERR4
+ 40
+0.0
+  9
+$USERR5
+ 40
+0.0
+  9
+$WORLDVIEW
+ 70
+1
+  9
+$SHADEDGE
+ 70
+3
+  9
+$SHADEDIF
+ 70
+70
+  9
+$TILEMODE
+ 70
+1
+  9
+$MAXACTVP
+ 70
+64
+  9
+$PINSBASE
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+  9
+$PLIMCHECK
+ 70
+0
+  9
+$PEXTMIN
+ 10
+1e+20
+ 20
+1e+20
+ 30
+1e+20
+  9
+$PEXTMAX
+ 10
+-1e+20
+ 20
+-1e+20
+ 30
+-1e+20
+  9
+$PLIMMIN
+ 10
+0.0
+ 20
+0.0
+  9
+$PLIMMAX
+ 10
+420.0
+ 20
+297.0
+  9
+$UNITMODE
+ 70
+0
+  9
+$VISRETAIN
+ 70
+1
+  9
+$PLINEGEN
+ 70
+0
+  9
+$PSLTSCALE
+ 70
+1
+  9
+$TREEDEPTH
+ 70
+3020
+  9
+$CMLSTYLE
+  2
+Standard
+  9
+$CMLJUST
+ 70
+0
+  9
+$CMLSCALE
+ 40
+20.0
+  9
+$PROXYGRAPHICS
+ 70
+1
+  9
+$MEASUREMENT
+ 70
+1
+  9
+$CELWEIGHT
+370
+-1
+  9
+$ENDCAPS
+280
+0
+  9
+$JOINSTYLE
+280
+0
+  9
+$LWDISPLAY
+290
+0
+  9
+$INSUNITS
+ 70
+6
+  9
+$HYPERLINKBASE
+  1
+
+  9
+$STYLESHEET
+  1
+
+  9
+$XEDIT
+290
+1
+  9
+$CEPSNTYPE
+380
+0
+  9
+$PSTYLEMODE
+290
+1
+  9
+$FINGERPRINTGUID
+  2
+{A9AEF636-45DB-4B46-9678-1DD4BF7DF19B}
+  9
+$VERSIONGUID
+  2
+{7E3950AA-D3A7-478F-8D3A-558DDB3B0868}
+  9
+$EXTNAMES
+290
+1
+  9
+$PSVPSCALE
+ 40
+0.0
+  9
+$OLESTARTUP
+290
+0
+  9
+$SORTENTS
+280
+127
+  9
+$INDEXCTL
+280
+0
+  9
+$HIDETEXT
+280
+1
+  9
+$XCLIPFRAME
+280
+1
+  9
+$HALOGAP
+280
+0
+  9
+$OBSCOLOR
+ 70
+257
+  9
+$OBSLTYPE
+280
+0
+  9
+$INTERSECTIONDISPLAY
+280
+0
+  9
+$INTERSECTIONCOLOR
+ 70
+257
+  9
+$DIMASSOC
+280
+2
+  9
+$PROJECTNAME
+  1
+
+  9
+$CAMERADISPLAY
+290
+0
+  9
+$LENSLENGTH
+ 40
+50.0
+  9
+$CAMERAHEIGHT
+ 40
+0.0
+  9
+$STEPSPERSEC
+ 40
+24.0
+  9
+$STEPSIZE
+ 40
+100.0
+  9
+$3DDWFPREC
+ 40
+2.0
+  9
+$PSOLWIDTH
+ 40
+0.005
+  9
+$PSOLHEIGHT
+ 40
+0.08
+  9
+$LOFTANG1
+ 40
+1.570796326795
+  9
+$LOFTANG2
+ 40
+1.570796326795
+  9
+$LOFTMAG1
+ 40
+0.0
+  9
+$LOFTMAG2
+ 40
+0.0
+  9
+$LOFTPARAM
+ 70
+7
+  9
+$LOFTNORMALS
+280
+1
+  9
+$LATITUDE
+ 40
+37.795
+  9
+$LONGITUDE
+ 40
+-122.394
+  9
+$NORTHDIRECTION
+ 40
+0.0
+  9
+$TIMEZONE
+ 70
+-8000
+  9
+$LIGHTGLYPHDISPLAY
+280
+1
+  9
+$TILEMODELIGHTSYNCH
+280
+1
+  9
+$CMATERIAL
+347
+20
+  9
+$SOLIDHIST
+280
+0
+  9
+$SHOWHIST
+280
+1
+  9
+$DWFFRAME
+280
+2
+  9
+$DGNFRAME
+280
+2
+  9
+$REALWORLDSCALE
+290
+1
+  9
+$INTERFERECOLOR
+ 62
+256
+  9
+$CSHADOW
+280
+0
+  9
+$SHADOWPLANELOCATION
+ 40
+0.0
+  0
+ENDSEC
+  0
+SECTION
+  2
+CLASSES
+  0
+CLASS
+  1
+ACDBDICTIONARYWDFLT
+  2
+AcDbDictionaryWithDefault
+  3
+ObjectDBX Classes
+ 90
+0
+ 91
+0
+280
+0
+281
+0
+  0
+CLASS
+  1
+SUN
+  2
+AcDbSun
+  3
+SCENEOE
+ 90
+1153
+ 91
+0
+280
+0
+281
+0
+  0
+CLASS
+  1
+VISUALSTYLE
+  2
+AcDbVisualStyle
+  3
+ObjectDBX Classes
+ 90
+4095
+ 91
+0
+280
+0
+281
+0
+  0
+CLASS
+  1
+MATERIAL
+  2
+AcDbMaterial
+  3
+ObjectDBX Classes
+ 90
+1153
+ 91
+0
+280
+0
+281
+0
+  0
+CLASS
+  1
+SCALE
+  2
+AcDbScale
+  3
+ObjectDBX Classes
+ 90
+1153
+ 91
+0
+280
+0
+281
+0
+  0
+CLASS
+  1
+TABLESTYLE
+  2
+AcDbTableStyle
+  3
+ObjectDBX Classes
+ 90
+4095
+ 91
+0
+280
+0
+281
+0
+  0
+CLASS
+  1
+MLEADERSTYLE
+  2
+AcDbMLeaderStyle
+  3
+ACDB_MLEADERSTYLE_CLASS
+ 90
+4095
+ 91
+0
+280
+0
+281
+0
+  0
+CLASS
+  1
+DICTIONARYVAR
+  2
+AcDbDictionaryVar
+  3
+ObjectDBX Classes
+ 90
+0
+ 91
+0
+280
+0
+281
+0
+  0
+CLASS
+  1
+CELLSTYLEMAP
+  2
+AcDbCellStyleMap
+  3
+ObjectDBX Classes
+ 90
+1152
+ 91
+0
+280
+0
+281
+0
+  0
+CLASS
+  1
+MENTALRAYRENDERSETTINGS
+  2
+AcDbMentalRayRenderSettings
+  3
+SCENEOE
+ 90
+1024
+ 91
+0
+280
+0
+281
+0
+  0
+CLASS
+  1
+ACDBDETAILVIEWSTYLE
+  2
+AcDbDetailViewStyle
+  3
+ObjectDBX Classes
+ 90
+1025
+ 91
+0
+280
+0
+281
+0
+  0
+CLASS
+  1
+ACDBSECTIONVIEWSTYLE
+  2
+AcDbSectionViewStyle
+  3
+ObjectDBX Classes
+ 90
+1025
+ 91
+0
+280
+0
+281
+0
+  0
+CLASS
+  1
+RASTERVARIABLES
+  2
+AcDbRasterVariables
+  3
+ISM
+ 90
+0
+ 91
+0
+280
+0
+281
+0
+  0
+CLASS
+  1
+ACDBPLACEHOLDER
+  2
+AcDbPlaceHolder
+  3
+ObjectDBX Classes
+ 90
+0
+ 91
+0
+280
+0
+281
+0
+  0
+CLASS
+  1
+LAYOUT
+  2
+AcDbLayout
+  3
+ObjectDBX Classes
+ 90
+0
+ 91
+0
+280
+0
+281
+0
+  0
+ENDSEC
+  0
+SECTION
+  2
+TABLES
+  0
+TABLE
+  2
+VPORT
+  5
+8
+330
+0
+100
+AcDbSymbolTable
+ 70
+1
+  0
+VPORT
+  5
+23
+330
+8
+100
+AcDbSymbolTableRecord
+100
+AcDbViewportTableRecord
+  2
+*Active
+ 70
+0
+ 10
+0.0
+ 20
+0.0
+ 11
+1.0
+ 21
+1.0
+ 12
+0.0
+ 22
+0.0
+ 13
+0.0
+ 23
+0.0
+ 14
+0.5
+ 24
+0.5
+ 15
+0.5
+ 25
+0.5
+ 16
+0.0
+ 26
+0.0
+ 36
+1.0
+ 17
+0.0
+ 27
+0.0
+ 37
+0.0
+ 40
+1000.0
+ 41
+1.34
+ 42
+50.0
+ 43
+0.0
+ 44
+0.0
+ 50
+0.0
+ 51
+0.0
+ 71
+0
+ 72
+1000
+ 73
+1
+ 74
+3
+ 75
+0
+ 76
+0
+ 77
+0
+ 78
+0
+281
+0
+ 65
+0
+146
+0.0
+  0
+ENDTAB
+  0
+TABLE
+  2
+LTYPE
+  5
+2
+330
+0
+100
+AcDbSymbolTable
+ 70
+3
+  0
+LTYPE
+  5
+24
+330
+2
+100
+AcDbSymbolTableRecord
+100
+AcDbLinetypeTableRecord
+  2
+ByBlock
+ 70
+0
+  3
+
+ 72
+65
+ 73
+0
+ 40
+0.0
+  0
+LTYPE
+  5
+25
+330
+2
+100
+AcDbSymbolTableRecord
+100
+AcDbLinetypeTableRecord
+  2
+ByLayer
+ 70
+0
+  3
+
+ 72
+65
+ 73
+0
+ 40
+0.0
+  0
+LTYPE
+  5
+26
+330
+2
+100
+AcDbSymbolTableRecord
+100
+AcDbLinetypeTableRecord
+  2
+Continuous
+ 70
+0
+  3
+
+ 72
+65
+ 73
+0
+ 40
+0.0
+  0
+ENDTAB
+  0
+TABLE
+  2
+LAYER
+  5
+1
+330
+0
+100
+AcDbSymbolTable
+ 70
+4
+  0
+LAYER
+  5
+27
+330
+1
+100
+AcDbSymbolTableRecord
+100
+AcDbLayerTableRecord
+  2
+0
+ 70
+0
+ 62
+7
+  6
+Continuous
+370
+-3
+390
+13
+347
+21
+  0
+LAYER
+  5
+28
+330
+1
+100
+AcDbSymbolTableRecord
+100
+AcDbLayerTableRecord
+  2
+Defpoints
+ 70
+0
+ 62
+7
+  6
+Continuous
+290
+0
+370
+-3
+390
+13
+347
+21
+  0
+LAYER
+  5
+2F
+330
+1
+100
+AcDbSymbolTableRecord
+100
+AcDbLayerTableRecord
+  2
+01_DUONG_CAT
+ 70
+0
+ 62
+4
+  6
+Continuous
+370
+-3
+390
+13
+347
+21
+  0
+LAYER
+  5
+30
+330
+1
+100
+AcDbSymbolTableRecord
+100
+AcDbLayerTableRecord
+  2
+03_TAM_PHOI
+ 70
+0
+ 62
+1
+  6
+Continuous
+370
+-3
+390
+13
+347
+21
+  0
+ENDTAB
+  0
+TABLE
+  2
+STYLE
+  5
+5
+330
+0
+100
+AcDbSymbolTable
+ 70
+1
+  0
+STYLE
+  5
+29
+330
+5
+100
+AcDbSymbolTableRecord
+100
+AcDbTextStyleTableRecord
+  2
+Standard
+ 70
+0
+ 40
+0.0
+ 41
+1.0
+ 50
+0.0
+ 71
+0
+ 42
+2.5
+  3
+txt
+  4
+
+  0
+ENDTAB
+  0
+TABLE
+  2
+VIEW
+  5
+7
+330
+0
+100
+AcDbSymbolTable
+ 70
+0
+  0
+ENDTAB
+  0
+TABLE
+  2
+UCS
+  5
+6
+330
+0
+100
+AcDbSymbolTable
+ 70
+0
+  0
+ENDTAB
+  0
+TABLE
+  2
+APPID
+  5
+3
+330
+0
+100
+AcDbSymbolTable
+ 70
+3
+  0
+APPID
+  5
+2A
+330
+3
+100
+AcDbSymbolTableRecord
+100
+AcDbRegAppTableRecord
+  2
+ACAD
+ 70
+0
+  0
+APPID
+  5
+1E3
+330
+3
+100
+AcDbSymbolTableRecord
+100
+AcDbRegAppTableRecord
+  2
+HATCHBACKGROUNDCOLOR
+ 70
+0
+  0
+APPID
+  5
+1E4
+330
+3
+100
+AcDbSymbolTableRecord
+100
+AcDbRegAppTableRecord
+  2
+EZDXF
+ 70
+0
+  0
+ENDTAB
+  0
+TABLE
+  2
+DIMSTYLE
+  5
+4
+330
+0
+100
+AcDbSymbolTable
+ 70
+1
+100
+AcDbDimStyleTable
+  0
+DIMSTYLE
+105
+2B
+330
+4
+100
+AcDbSymbolTableRecord
+100
+AcDbDimStyleTableRecord
+  2
+Standard
+ 70
+0
+ 40
+1.0
+ 41
+2.5
+ 42
+0.625
+ 43
+3.75
+ 44
+1.25
+ 45
+0.0
+ 46
+0.0
+ 47
+0.0
+ 48
+0.0
+ 49
+2.5
+140
+2.5
+141
+2.5
+142
+0.0
+143
+0.03937007874
+144
+1.0
+145
+0.0
+146
+1.0
+147
+0.625
+148
+0.0
+ 69
+0
+ 70
+0
+ 71
+0
+ 72
+0
+ 73
+0
+ 74
+0
+ 75
+0
+ 76
+0
+ 77
+1
+ 78
+8
+ 79
+3
+170
+0
+171
+3
+172
+1
+173
+0
+174
+0
+175
+0
+176
+0
+177
+0
+178
+0
+179
+2
+271
+2
+272
+2
+273
+2
+274
+3
+275
+0
+276
+0
+277
+2
+278
+44
+279
+0
+280
+0
+281
+0
+282
+0
+283
+0
+284
+8
+285
+0
+286
+0
+288
+0
+289
+3
+290
+0
+371
+-2
+372
+-2
+  0
+ENDTAB
+  0
+TABLE
+  2
+BLOCK_RECORD
+  5
+9
+330
+0
+100
+AcDbSymbolTable
+ 70
+2
+  0
+BLOCK_RECORD
+  5
+17
+330
+9
+100
+AcDbSymbolTableRecord
+100
+AcDbBlockTableRecord
+  2
+*Model_Space
+340
+1A
+ 70
+0
+280
+1
+281
+0
+  0
+BLOCK_RECORD
+  5
+1B
+330
+9
+100
+AcDbSymbolTableRecord
+100
+AcDbBlockTableRecord
+  2
+*Paper_Space
+340
+1E
+ 70
+0
+280
+1
+281
+0
+  0
+ENDTAB
+  0
+ENDSEC
+  0
+SECTION
+  2
+BLOCKS
+  0
+BLOCK
+  5
+18
+330
+17
+100
+AcDbEntity
+  8
+0
+100
+AcDbBlockBegin
+  2
+*Model_Space
+ 70
+0
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+  3
+*Model_Space
+  1
+
+  0
+ENDBLK
+  5
+19
+330
+17
+100
+AcDbEntity
+  8
+0
+100
+AcDbBlockEnd
+  0
+BLOCK
+  5
+1C
+330
+1B
+100
+AcDbEntity
+  8
+0
+100
+AcDbBlockBegin
+  2
+*Paper_Space
+ 70
+0
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+  3
+*Paper_Space
+  1
+
+  0
+ENDBLK
+  5
+1D
+330
+1B
+100
+AcDbEntity
+  8
+0
+100
+AcDbBlockEnd
+  0
+ENDSEC
+  0
+SECTION
+  2
+ENTITIES
+  0
+POLYLINE
+  5
+31
+330
+17
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDb2dPolyline
+ 66
+1
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+ 70
+1
+  0
+VERTEX
+  5
+32
+330
+31
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDbVertex
+100
+AcDb2dVertex
+ 10
+442.5
+ 20
+1094.324954
+ 30
+0.0
+ 42
+0.019994
+ 70
+0
+  0
+VERTEX
+  5
+33
+330
+31
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDbVertex
+100
+AcDb2dVertex
+ 10
+414.525132
+ 20
+1089.174882
+ 30
+0.0
+ 42
+0.001842
+ 70
+0
+  0
+VERTEX
+  5
+34
+330
+31
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDbVertex
+100
+AcDb2dVertex
+ 10
+345.79121
+ 20
+1073.391025
+ 30
+0.0
+ 42
+0.001523
+ 70
+0
+  0
+VERTEX
+  5
+35
+330
+31
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDbVertex
+100
+AcDb2dVertex
+ 10
+276.164751
+ 20
+1056.908079
+ 30
+0.0
+ 42
+0.027062
+ 70
+0
+  0
+VERTEX
+  5
+36
+330
+31
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDbVertex
+100
+AcDb2dVertex
+ 10
+254.054402
+ 20
+1050.319417
+ 30
+0.0
+ 42
+0.020305
+ 70
+0
+  0
+VERTEX
+  5
+37
+330
+31
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDbVertex
+100
+AcDb2dVertex
+ 10
+249.814352
+ 20
+1048.604581
+ 30
+0.0
+ 42
+0.040748
+ 70
+0
+  0
+VERTEX
+  5
+38
+330
+31
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDbVertex
+100
+AcDb2dVertex
+ 10
+246.658224
+ 20
+1046.854139
+ 30
+0.0
+ 42
+0.035578
+ 70
+0
+  0
+VERTEX
+  5
+39
+330
+31
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDbVertex
+100
+AcDb2dVertex
+ 10
+243.569127
+ 20
+1044.46183
+ 30
+0.0
+ 42
+0.012147
+ 70
+0
+  0
+VERTEX
+  5
+3A
+330
+31
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDbVertex
+100
+AcDb2dVertex
+ 10
+239.43568
+ 20
+1040.577207
+ 30
+0.0
+ 42
+0.025205
+ 70
+0
+  0
+VERTEX
+  5
+3B
+330
+31
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDbVertex
+100
+AcDb2dVertex
+ 10
+234.237484
+ 20
+1034.903975
+ 30
+0.0
+ 42
+0.041287
+ 70
+0
+  0
+VERTEX
+  5
+3C
+330
+31
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDbVertex
+100
+AcDb2dVertex
+ 10
+230.512174
+ 20
+1029.560271
+ 30
+0.0
+ 42
+0.030697
+ 70
+0
+  0
+VERTEX
+  5
+3D
+330
+31
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDbVertex
+100
+AcDb2dVertex
+ 10
+227.046018
+ 20
+1022.649635
+ 30
+0.0
+ 42
+0.008196
+ 70
+0
+  0
+VERTEX
+  5
+3E
+330
+31
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDbVertex
+100
+AcDb2dVertex
+ 10
+222.397169
+ 20
+1011.247293
+ 30
+0.0
+ 42
+0.002995
+ 70
+0
+  0
+VERTEX
+  5
+3F
+330
+31
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDbVertex
+100
+AcDb2dVertex
+ 10
+215.33728
+ 20
+992.758129
+ 30
+0.0
+ 42
+0.004465
+ 70
+0
+  0
+VERTEX
+  5
+40
+330
+31
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDbVertex
+100
+AcDb2dVertex
+ 10
+209.403878
+ 20
+976.495072
+ 30
+0.0
+ 42
+0.003242
+ 70
+0
+  0
+VERTEX
+  5
+41
+330
+31
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDbVertex
+100
+AcDb2dVertex
+ 10
+202.545024
+ 20
+956.755689
+ 30
+0.0
+ 42
+0.000852
+ 70
+0
+  0
+VERTEX
+  5
+42
+330
+31
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDbVertex
+100
+AcDb2dVertex
+ 10
+191.817367
+ 20
+925.04715
+ 30
+0.0
+ 42
+-0.000879
+ 70
+0
+  0
+VERTEX
+  5
+43
+330
+31
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDbVertex
+100
+AcDb2dVertex
+ 10
+184.511358
+ 20
+903.456106
+ 30
+0.0
+ 42
+-0.00071
+ 70
+0
+  0
+VERTEX
+  5
+44
+330
+31
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDbVertex
+100
+AcDb2dVertex
+ 10
+176.591853
+ 20
+880.294725
+ 30
+0.0
+ 42
+-0.000717
+ 70
+0
+  0
+VERTEX
+  5
+45
+330
+31
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDbVertex
+100
+AcDb2dVertex
+ 10
+169.221694
+ 20
+858.93928
+ 30
+0.0
+ 42
+-0.00185
+ 70
+0
+  0
+VERTEX
+  5
+46
+330
+31
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDbVertex
+100
+AcDb2dVertex
+ 10
+163.820978
+ 20
+843.54715
+ 30
+0.0
+ 42
+0.00256
+ 70
+0
+  0
+VERTEX
+  5
+47
+330
+31
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDbVertex
+100
+AcDb2dVertex
+ 10
+153.652246
+ 20
+814.433835
+ 30
+0.0
+ 42
+0.002095
+ 70
+0
+  0
+VERTEX
+  5
+48
+330
+31
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDbVertex
+100
+AcDb2dVertex
+ 10
+143.069694
+ 20
+783.204743
+ 30
+0.0
+ 42
+0.00206
+ 70
+0
+  0
+VERTEX
+  5
+49
+330
+31
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDbVertex
+100
+AcDb2dVertex
+ 10
+132.540875
+ 20
+751.263429
+ 30
+0.0
+ 42
+0.002215
+ 70
+0
+  0
+VERTEX
+  5
+4A
+330
+31
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDbVertex
+100
+AcDb2dVertex
+ 10
+122.53104
+ 20
+720.0
+ 30
+0.0
+ 42
+-0.000539
+ 70
+0
+  0
+VERTEX
+  5
+4B
+330
+31
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDbVertex
+100
+AcDb2dVertex
+ 10
+118.638124
+ 20
+707.699552
+ 30
+0.0
+ 42
+-0.000619
+ 70
+0
+  0
+VERTEX
+  5
+4C
+330
+31
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDbVertex
+100
+AcDb2dVertex
+ 10
+114.893568
+ 20
+695.9625
+ 30
+0.0
+ 42
+-0.000556
+ 70
+0
+  0
+VERTEX
+  5
+4D
+330
+31
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDbVertex
+100
+AcDb2dVertex
+ 10
+111.694891
+ 20
+686.017279
+ 30
+0.0
+ 42
+-0.003573
+ 70
+0
+  0
+VERTEX
+  5
+4E
+330
+31
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDbVertex
+100
+AcDb2dVertex
+ 10
+110.035341
+ 20
+681.0
+ 30
+0.0
+ 42
+0.007018
+ 70
+0
+  0
+VERTEX
+  5
+4F
+330
+31
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDbVertex
+100
+AcDb2dVertex
+ 10
+99.998734
+ 20
+649.940357
+ 30
+0.0
+ 42
+0.019467
+ 70
+0
+  0
+VERTEX
+  5
+50
+330
+31
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDbVertex
+100
+AcDb2dVertex
+ 10
+94.108242
+ 20
+627.760205
+ 30
+0.0
+ 42
+0.026939
+ 70
+0
+  0
+VERTEX
+  5
+51
+330
+31
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDbVertex
+100
+AcDb2dVertex
+ 10
+91.375865
+ 20
+611.530102
+ 30
+0.0
+ 42
+0.083957
+ 70
+0
+  0
+VERTEX
+  5
+52
+330
+31
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDbVertex
+100
+AcDb2dVertex
+ 10
+91.978695
+ 20
+600.5
+ 30
+0.0
+ 42
+0.057798
+ 70
+0
+  0
+VERTEX
+  5
+53
+330
+31
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDbVertex
+100
+AcDb2dVertex
+ 10
+93.671834
+ 20
+595.676576
+ 30
+0.0
+ 42
+0.024517
+ 70
+0
+  0
+VERTEX
+  5
+54
+330
+31
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDbVertex
+100
+AcDb2dVertex
+ 10
+96.975105
+ 20
+589.659725
+ 30
+0.0
+ 42
+0.021865
+ 70
+0
+  0
+VERTEX
+  5
+55
+330
+31
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDbVertex
+100
+AcDb2dVertex
+ 10
+101.500495
+ 20
+582.970963
+ 30
+0.0
+ 42
+0.016412
+ 70
+0
+  0
+VERTEX
+  5
+56
+330
+31
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDbVertex
+100
+AcDb2dVertex
+ 10
+107.030491
+ 20
+576.010479
+ 30
+0.0
+ 42
+-0.001714
+ 70
+0
+  0
+VERTEX
+  5
+57
+330
+31
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDbVertex
+100
+AcDb2dVertex
+ 10
+109.58779
+ 20
+572.979027
+ 30
+0.0
+ 42
+-0.000912
+ 70
+0
+  0
+VERTEX
+  5
+58
+330
+31
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDbVertex
+100
+AcDb2dVertex
+ 10
+112.734126
+ 20
+569.209328
+ 30
+0.0
+ 42
+-0.000907
+ 70
+0
+  0
+VERTEX
+  5
+59
+330
+31
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDbVertex
+100
+AcDb2dVertex
+ 10
+115.935573
+ 20
+565.345111
+ 30
+0.0
+ 42
+-0.00141
+ 70
+0
+  0
+VERTEX
+  5
+5A
+330
+31
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDbVertex
+100
+AcDb2dVertex
+ 10
+118.680902
+ 20
+562.0
+ 30
+0.0
+ 42
+0.024127
+ 70
+0
+  0
+VERTEX
+  5
+5B
+330
+31
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDbVertex
+100
+AcDb2dVertex
+ 10
+127.504859
+ 20
+552.192531
+ 30
+0.0
+ 42
+0.003309
+ 70
+0
+  0
+VERTEX
+  5
+5C
+330
+31
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDbVertex
+100
+AcDb2dVertex
+ 10
+147.00323
+ 20
+532.776789
+ 30
+0.0
+ 42
+0.002797
+ 70
+0
+  0
+VERTEX
+  5
+5D
+330
+31
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDbVertex
+100
+AcDb2dVertex
+ 10
+175.484154
+ 20
+505.100977
+ 30
+0.0
+ 42
+0.000874
+ 70
+0
+  0
+VERTEX
+  5
+5E
+330
+31
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDbVertex
+100
+AcDb2dVertex
+ 10
+218.5
+ 20
+463.910887
+ 30
+0.0
+ 42
+0.000751
+ 70
+0
+  0
+VERTEX
+  5
+5F
+330
+31
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDbVertex
+100
+AcDb2dVertex
+ 10
+264.426727
+ 20
+420.218734
+ 30
+0.0
+ 42
+0.004996
+ 70
+0
+  0
+VERTEX
+  5
+60
+330
+31
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDbVertex
+100
+AcDb2dVertex
+ 10
+287.573134
+ 20
+398.699913
+ 30
+0.0
+ 42
+0.008875
+ 70
+0
+  0
+VERTEX
+  5
+61
+330
+31
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDbVertex
+100
+AcDb2dVertex
+ 10
+301.909212
+ 20
+386.094913
+ 30
+0.0
+ 42
+0.045979
+ 70
+0
+  0
+VERTEX
+  5
+62
+330
+31
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDbVertex
+100
+AcDb2dVertex
+ 10
+310.537268
+ 20
+380.044183
+ 30
+0.0
+ 42
+0.013639
+ 70
+0
+  0
+VERTEX
+  5
+63
+330
+31
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDbVertex
+100
+AcDb2dVertex
+ 10
+320.084127
+ 20
+374.922314
+ 30
+0.0
+ 42
+0.043177
+ 70
+0
+  0
+VERTEX
+  5
+64
+330
+31
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDbVertex
+100
+AcDb2dVertex
+ 10
+326.817766
+ 20
+372.241858
+ 30
+0.0
+ 42
+0.048628
+ 70
+0
+  0
+VERTEX
+  5
+65
+330
+31
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDbVertex
+100
+AcDb2dVertex
+ 10
+333.471092
+ 20
+370.925264
+ 30
+0.0
+ 42
+0.02101
+ 70
+0
+  0
+VERTEX
+  5
+66
+330
+31
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDbVertex
+100
+AcDb2dVertex
+ 10
+342.5
+ 20
+370.41759
+ 30
+0.0
+ 42
+0.012862
+ 70
+0
+  0
+VERTEX
+  5
+67
+330
+31
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDbVertex
+100
+AcDb2dVertex
+ 10
+353.721906
+ 20
+370.547399
+ 30
+0.0
+ 42
+0.003181
+ 70
+0
+  0
+VERTEX
+  5
+68
+330
+31
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDbVertex
+100
+AcDb2dVertex
+ 10
+372.109273
+ 20
+371.350546
+ 30
+0.0
+ 42
+0.003218
+ 70
+0
+  0
+VERTEX
+  5
+69
+330
+31
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDbVertex
+100
+AcDb2dVertex
+ 10
+390.521142
+ 20
+372.390999
+ 30
+0.0
+ 42
+0.012218
+ 70
+0
+  0
+VERTEX
+  5
+6A
+330
+31
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDbVertex
+100
+AcDb2dVertex
+ 10
+402.0
+ 20
+373.395888
+ 30
+0.0
+ 42
+-0.003625
+ 70
+0
+  0
+VERTEX
+  5
+6B
+330
+31
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDbVertex
+100
+AcDb2dVertex
+ 10
+405.694975
+ 20
+373.78344
+ 30
+0.0
+ 42
+-0.000221
+ 70
+0
+  0
+VERTEX
+  5
+6C
+330
+31
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDbVertex
+100
+AcDb2dVertex
+ 10
+416.753125
+ 20
+374.857375
+ 30
+0.0
+ 42
+-0.000329
+ 70
+0
+  0
+VERTEX
+  5
+6D
+330
+31
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDbVertex
+100
+AcDb2dVertex
+ 10
+429.926795
+ 20
+376.122142
+ 30
+0.0
+ 42
+-0.000243
+ 70
+0
+  0
+VERTEX
+  5
+6E
+330
+31
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDbVertex
+100
+AcDb2dVertex
+ 10
+444.5
+ 20
+377.504432
+ 30
+0.0
+ 42
+0.00031
+ 70
+0
+  0
+VERTEX
+  5
+6F
+330
+31
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDbVertex
+100
+AcDb2dVertex
+ 10
+459.362639
+ 20
+378.916185
+ 30
+0.0
+ 42
+0.000367
+ 70
+0
+  0
+VERTEX
+  5
+70
+330
+31
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDbVertex
+100
+AcDb2dVertex
+ 10
+473.421875
+ 20
+380.270838
+ 30
+0.0
+ 42
+0.00032
+ 70
+0
+  0
+VERTEX
+  5
+71
+330
+31
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDbVertex
+100
+AcDb2dVertex
+ 10
+485.292047
+ 20
+381.431014
+ 30
+0.0
+ 42
+0.002314
+ 70
+0
+  0
+VERTEX
+  5
+72
+330
+31
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDbVertex
+100
+AcDb2dVertex
+ 10
+491.0
+ 20
+382.019269
+ 30
+0.0
+ 42
+-0.001723
+ 70
+0
+  0
+VERTEX
+  5
+73
+330
+31
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDbVertex
+100
+AcDb2dVertex
+ 10
+496.464212
+ 20
+382.588934
+ 30
+0.0
+ 42
+-0.000308
+ 70
+0
+  0
+VERTEX
+  5
+74
+330
+31
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDbVertex
+100
+AcDb2dVertex
+ 10
+506.66875
+ 20
+383.610922
+ 30
+0.0
+ 42
+-0.000333
+ 70
+0
+  0
+VERTEX
+  5
+75
+330
+31
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDbVertex
+100
+AcDb2dVertex
+ 10
+518.626382
+ 20
+384.793006
+ 30
+0.0
+ 42
+-0.0003
+ 70
+0
+  0
+VERTEX
+  5
+76
+330
+31
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDbVertex
+100
+AcDb2dVertex
+ 10
+531.0
+ 20
+386.000394
+ 30
+0.0
+ 42
+0.000323
+ 70
+0
+  0
+VERTEX
+  5
+77
+330
+31
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDbVertex
+100
+AcDb2dVertex
+ 10
+557.755301
+ 20
+388.612336
+ 30
+0.0
+ 42
+0.003769
+ 70
+0
+  0
+VERTEX
+  5
+78
+330
+31
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDbVertex
+100
+AcDb2dVertex
+ 10
+568.199235
+ 20
+389.718276
+ 30
+0.0
+ 42
+0.006684
+ 70
+0
+  0
+VERTEX
+  5
+79
+330
+31
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDbVertex
+100
+AcDb2dVertex
+ 10
+576.55006
+ 20
+390.779532
+ 30
+0.0
+ 42
+0.002108
+ 70
+0
+  0
+VERTEX
+  5
+7A
+330
+31
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDbVertex
+100
+AcDb2dVertex
+ 10
+589.0
+ 20
+392.584696
+ 30
+0.0
+ 42
+0.002963
+ 70
+0
+  0
+VERTEX
+  5
+7B
+330
+31
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDbVertex
+100
+AcDb2dVertex
+ 10
+605.549335
+ 20
+395.155871
+ 30
+0.0
+ 42
+0.006625
+ 70
+0
+  0
+VERTEX
+  5
+7C
+330
+31
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDbVertex
+100
+AcDb2dVertex
+ 10
+618.088193
+ 20
+397.350965
+ 30
+0.0
+ 42
+0.005926
+ 70
+0
+  0
+VERTEX
+  5
+7D
+330
+31
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDbVertex
+100
+AcDb2dVertex
+ 10
+627.453167
+ 20
+399.233827
+ 30
+0.0
+ 42
+0.068801
+ 70
+0
+  0
+VERTEX
+  5
+7E
+330
+31
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDbVertex
+100
+AcDb2dVertex
+ 10
+630.960733
+ 20
+400.504839
+ 30
+0.0
+ 42
+0.086373
+ 70
+0
+  0
+VERTEX
+  5
+7F
+330
+31
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDbVertex
+100
+AcDb2dVertex
+ 10
+636.799671
+ 20
+405.011721
+ 30
+0.0
+ 42
+0.010306
+ 70
+0
+  0
+VERTEX
+  5
+80
+330
+31
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDbVertex
+100
+AcDb2dVertex
+ 10
+647.61168
+ 20
+417.326331
+ 30
+0.0
+ 42
+0.011745
+ 70
+0
+  0
+VERTEX
+  5
+81
+330
+31
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDbVertex
+100
+AcDb2dVertex
+ 10
+660.167837
+ 20
+432.967727
+ 30
+0.0
+ 42
+0.008426
+ 70
+0
+  0
+VERTEX
+  5
+82
+330
+31
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDbVertex
+100
+AcDb2dVertex
+ 10
+673.484
+ 20
+451.0
+ 30
+0.0
+ 42
+-0.000886
+ 70
+0
+  0
+VERTEX
+  5
+83
+330
+31
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDbVertex
+100
+AcDb2dVertex
+ 10
+679.401978
+ 20
+459.272114
+ 30
+0.0
+ 42
+-0.000748
+ 70
+0
+  0
+VERTEX
+  5
+84
+330
+31
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDbVertex
+100
+AcDb2dVertex
+ 10
+685.691485
+ 20
+468.003125
+ 30
+0.0
+ 42
+-0.000754
+ 70
+0
+  0
+VERTEX
+  5
+85
+330
+31
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDbVertex
+100
+AcDb2dVertex
+ 10
+691.451456
+ 20
+475.948602
+ 30
+0.0
+ 42
+-0.002104
+ 70
+0
+  0
+VERTEX
+  5
+86
+330
+31
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDbVertex
+100
+AcDb2dVertex
+ 10
+695.524488
+ 20
+481.5
+ 30
+0.0
+ 42
+0.003399
+ 70
+0
+  0
+VERTEX
+  5
+87
+330
+31
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDbVertex
+100
+AcDb2dVertex
+ 10
+699.533123
+ 20
+486.993389
+ 30
+0.0
+ 42
+0.001294
+ 70
+0
+  0
+VERTEX
+  5
+88
+330
+31
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDbVertex
+100
+AcDb2dVertex
+ 10
+705.048921
+ 20
+494.703125
+ 30
+0.0
+ 42
+0.001282
+ 70
+0
+  0
+VERTEX
+  5
+89
+330
+31
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDbVertex
+100
+AcDb2dVertex
+ 10
+710.998973
+ 20
+503.111039
+ 30
+0.0
+ 42
+0.00157
+ 70
+0
+  0
+VERTEX
+  5
+8A
+330
+31
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDbVertex
+100
+AcDb2dVertex
+ 10
+716.514526
+ 20
+511.0
+ 30
+0.0
+ 42
+-0.000864
+ 70
+0
+  0
+VERTEX
+  5
+8B
+330
+31
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDbVertex
+100
+AcDb2dVertex
+ 10
+725.660149
+ 20
+524.120483
+ 30
+0.0
+ 42
+-0.001624
+ 70
+0
+  0
+VERTEX
+  5
+8C
+330
+31
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDbVertex
+100
+AcDb2dVertex
+ 10
+733.101915
+ 20
+534.684127
+ 30
+0.0
+ 42
+-0.001145
+ 70
+0
+  0
+VERTEX
+  5
+8D
+330
+31
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDbVertex
+100
+AcDb2dVertex
+ 10
+742.131817
+ 20
+547.352538
+ 30
+0.0
+ 42
+-0.00024
+ 70
+0
+  0
+VERTEX
+  5
+8E
+330
+31
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDbVertex
+100
+AcDb2dVertex
+ 10
+758.010961
+ 20
+569.5
+ 30
+0.0
+ 42
+0.003744
+ 70
+0
+  0
+VERTEX
+  5
+8F
+330
+31
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDbVertex
+100
+AcDb2dVertex
+ 10
+770.421614
+ 20
+587.068502
+ 30
+0.0
+ 42
+0.006247
+ 70
+0
+  0
+VERTEX
+  5
+90
+330
+31
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDbVertex
+100
+AcDb2dVertex
+ 10
+780.570472
+ 20
+602.062202
+ 30
+0.0
+ 42
+0.007226
+ 70
+0
+  0
+VERTEX
+  5
+91
+330
+31
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDbVertex
+100
+AcDb2dVertex
+ 10
+788.416592
+ 20
+614.354862
+ 30
+0.0
+ 42
+0.02099
+ 70
+0
+  0
+VERTEX
+  5
+92
+330
+31
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDbVertex
+100
+AcDb2dVertex
+ 10
+793.352082
+ 20
+623.144009
+ 30
+0.0
+ 42
+0.012061
+ 70
+0
+  0
+VERTEX
+  5
+93
+330
+31
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDbVertex
+100
+AcDb2dVertex
+ 10
+795.535098
+ 20
+627.714819
+ 30
+0.0
+ 42
+0.045007
+ 70
+0
+  0
+VERTEX
+  5
+94
+330
+31
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDbVertex
+100
+AcDb2dVertex
+ 10
+796.571063
+ 20
+630.724649
+ 30
+0.0
+ 42
+0.047972
+ 70
+0
+  0
+VERTEX
+  5
+95
+330
+31
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDbVertex
+100
+AcDb2dVertex
+ 10
+797.01851
+ 20
+633.774555
+ 30
+0.0
+ 42
+0.015021
+ 70
+0
+  0
+VERTEX
+  5
+96
+330
+31
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDbVertex
+100
+AcDb2dVertex
+ 10
+797.109876
+ 20
+638.39792
+ 30
+0.0
+ 42
+0.04879
+ 70
+0
+  0
+VERTEX
+  5
+97
+330
+31
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDbVertex
+100
+AcDb2dVertex
+ 10
+795.902432
+ 20
+649.557121
+ 30
+0.0
+ 42
+0.032052
+ 70
+0
+  0
+VERTEX
+  5
+98
+330
+31
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDbVertex
+100
+AcDb2dVertex
+ 10
+792.460647
+ 20
+662.023882
+ 30
+0.0
+ 42
+0.022445
+ 70
+0
+  0
+VERTEX
+  5
+99
+330
+31
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDbVertex
+100
+AcDb2dVertex
+ 10
+786.182649
+ 20
+677.81835
+ 30
+0.0
+ 42
+0.007802
+ 70
+0
+  0
+VERTEX
+  5
+9A
+330
+31
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDbVertex
+100
+AcDb2dVertex
+ 10
+775.771927
+ 20
+700.0
+ 30
+0.0
+ 42
+-0.000489
+ 70
+0
+  0
+VERTEX
+  5
+9B
+330
+31
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDbVertex
+100
+AcDb2dVertex
+ 10
+770.098635
+ 20
+711.642033
+ 30
+0.0
+ 42
+-0.000153
+ 70
+0
+  0
+VERTEX
+  5
+9C
+330
+31
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDbVertex
+100
+AcDb2dVertex
+ 10
+761.614337
+ 20
+729.109375
+ 30
+0.0
+ 42
+-0.000153
+ 70
+0
+  0
+VERTEX
+  5
+9D
+330
+31
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDbVertex
+100
+AcDb2dVertex
+ 10
+752.151645
+ 20
+748.621357
+ 30
+0.0
+ 42
+-0.000169
+ 70
+0
+  0
+VERTEX
+  5
+9E
+330
+31
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDbVertex
+100
+AcDb2dVertex
+ 10
+743.011093
+ 20
+767.5
+ 30
+0.0
+ 42
+9.8e-05
+ 70
+0
+  0
+VERTEX
+  5
+9F
+330
+31
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDbVertex
+100
+AcDb2dVertex
+ 10
+733.418397
+ 20
+787.319624
+ 30
+0.0
+ 42
+6.8e-05
+ 70
+0
+  0
+VERTEX
+  5
+A0
+330
+31
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDbVertex
+100
+AcDb2dVertex
+ 10
+722.572563
+ 20
+809.709375
+ 30
+0.0
+ 42
+6.9e-05
+ 70
+0
+  0
+VERTEX
+  5
+A1
+330
+31
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDbVertex
+100
+AcDb2dVertex
+ 10
+712.15441
+ 20
+831.201226
+ 30
+0.0
+ 42
+0.000142
+ 70
+0
+  0
+VERTEX
+  5
+A2
+330
+31
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDbVertex
+100
+AcDb2dVertex
+ 10
+704.002476
+ 20
+848.0
+ 30
+0.0
+ 42
+-0.000205
+ 70
+0
+  0
+VERTEX
+  5
+A3
+330
+31
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDbVertex
+100
+AcDb2dVertex
+ 10
+695.774379
+ 20
+864.961154
+ 30
+0.0
+ 42
+-9.5e-05
+ 70
+0
+  0
+VERTEX
+  5
+A4
+330
+31
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDbVertex
+100
+AcDb2dVertex
+ 10
+685.087218
+ 20
+887.025
+ 30
+0.0
+ 42
+-9.4e-05
+ 70
+0
+  0
+VERTEX
+  5
+A5
+330
+31
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDbVertex
+100
+AcDb2dVertex
+ 10
+673.862889
+ 20
+910.22012
+ 30
+0.0
+ 42
+-0.00013
+ 70
+0
+  0
+VERTEX
+  5
+A6
+330
+31
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDbVertex
+100
+AcDb2dVertex
+ 10
+663.818809
+ 20
+931.0
+ 30
+0.0
+ 42
+0.00268
+ 70
+0
+  0
+VERTEX
+  5
+A7
+330
+31
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDbVertex
+100
+AcDb2dVertex
+ 10
+639.193724
+ 20
+981.290056
+ 30
+0.0
+ 42
+0.008779
+ 70
+0
+  0
+VERTEX
+  5
+A8
+330
+31
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDbVertex
+100
+AcDb2dVertex
+ 10
+622.159888
+ 20
+1014.148618
+ 30
+0.0
+ 42
+0.012171
+ 70
+0
+  0
+VERTEX
+  5
+A9
+330
+31
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDbVertex
+100
+AcDb2dVertex
+ 10
+609.451591
+ 20
+1036.336077
+ 30
+0.0
+ 42
+0.050136
+ 70
+0
+  0
+VERTEX
+  5
+AA
+330
+31
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDbVertex
+100
+AcDb2dVertex
+ 10
+600.160898
+ 20
+1048.693139
+ 30
+0.0
+ 42
+0.041183
+ 70
+0
+  0
+VERTEX
+  5
+AB
+330
+31
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDbVertex
+100
+AcDb2dVertex
+ 10
+597.07454
+ 20
+1051.531719
+ 30
+0.0
+ 42
+0.017604
+ 70
+0
+  0
+VERTEX
+  5
+AC
+330
+31
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDbVertex
+100
+AcDb2dVertex
+ 10
+592.52799
+ 20
+1054.819454
+ 30
+0.0
+ 42
+0.016335
+ 70
+0
+  0
+VERTEX
+  5
+AD
+330
+31
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDbVertex
+100
+AcDb2dVertex
+ 10
+587.106379
+ 20
+1058.205011
+ 30
+0.0
+ 42
+0.014386
+ 70
+0
+  0
+VERTEX
+  5
+AE
+330
+31
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDbVertex
+100
+AcDb2dVertex
+ 10
+581.243661
+ 20
+1061.383286
+ 30
+0.0
+ 42
+0.030877
+ 70
+0
+  0
+VERTEX
+  5
+AF
+330
+31
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDbVertex
+100
+AcDb2dVertex
+ 10
+573.024545
+ 20
+1064.919134
+ 30
+0.0
+ 42
+0.006452
+ 70
+0
+  0
+VERTEX
+  5
+B0
+330
+31
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDbVertex
+100
+AcDb2dVertex
+ 10
+558.189664
+ 20
+1070.027429
+ 30
+0.0
+ 42
+0.006799
+ 70
+0
+  0
+VERTEX
+  5
+B1
+330
+31
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDbVertex
+100
+AcDb2dVertex
+ 10
+540.91895
+ 20
+1075.467023
+ 30
+0.0
+ 42
+0.00667
+ 70
+0
+  0
+VERTEX
+  5
+B2
+330
+31
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDbVertex
+100
+AcDb2dVertex
+ 10
+523.396456
+ 20
+1080.471303
+ 30
+0.0
+ 42
+-0.000387
+ 70
+0
+  0
+VERTEX
+  5
+B3
+330
+31
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDbVertex
+100
+AcDb2dVertex
+ 10
+514.772812
+ 20
+1082.817343
+ 30
+0.0
+ 42
+-0.000385
+ 70
+0
+  0
+VERTEX
+  5
+B4
+330
+31
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDbVertex
+100
+AcDb2dVertex
+ 10
+506.141459
+ 20
+1085.17979
+ 30
+0.0
+ 42
+-0.000377
+ 70
+0
+  0
+VERTEX
+  5
+B5
+330
+31
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDbVertex
+100
+AcDb2dVertex
+ 10
+498.602235
+ 20
+1087.255665
+ 30
+0.0
+ 42
+-0.001515
+ 70
+0
+  0
+VERTEX
+  5
+B6
+330
+31
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDbVertex
+100
+AcDb2dVertex
+ 10
+494.0
+ 20
+1088.541606
+ 30
+0.0
+ 42
+0.021512
+ 70
+0
+  0
+VERTEX
+  5
+B7
+330
+31
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDbVertex
+100
+AcDb2dVertex
+ 10
+480.37162
+ 20
+1091.768255
+ 30
+0.0
+ 42
+0.01941
+ 70
+0
+  0
+VERTEX
+  5
+B8
+330
+31
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDbVertex
+100
+AcDb2dVertex
+ 10
+466.04139
+ 20
+1093.943514
+ 30
+0.0
+ 42
+0.020193
+ 70
+0
+  0
+VERTEX
+  5
+B9
+330
+31
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDbVertex
+100
+AcDb2dVertex
+ 10
+452.752568
+ 20
+1094.8946
+ 30
+0.0
+ 42
+0.043313
+ 70
+0
+  0
+SEQEND
+  5
+BA
+330
+31
+100
+AcDbEntity
+  8
+0
+  0
+POLYLINE
+  5
+BB
+330
+17
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDb2dPolyline
+ 66
+1
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+ 70
+1
+  0
+VERTEX
+  5
+BC
+330
+BB
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDbVertex
+100
+AcDb2dVertex
+ 10
+456.323549
+ 20
+1071.59874
+ 30
+0.0
+ 42
+0.06023
+ 70
+0
+  0
+VERTEX
+  5
+BD
+330
+BB
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDbVertex
+100
+AcDb2dVertex
+ 10
+451.922681
+ 20
+1069.571247
+ 30
+0.0
+ 42
+0.039726
+ 70
+0
+  0
+VERTEX
+  5
+BE
+330
+BB
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDbVertex
+100
+AcDb2dVertex
+ 10
+447.420503
+ 20
+1066.278678
+ 30
+0.0
+ 42
+0.039838
+ 70
+0
+  0
+VERTEX
+  5
+BF
+330
+BB
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDbVertex
+100
+AcDb2dVertex
+ 10
+443.515355
+ 20
+1062.333568
+ 30
+0.0
+ 42
+0.06254
+ 70
+0
+  0
+VERTEX
+  5
+C0
+330
+BB
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDbVertex
+100
+AcDb2dVertex
+ 10
+440.921077
+ 20
+1058.336967
+ 30
+0.0
+ 42
+0.101801
+ 70
+0
+  0
+VERTEX
+  5
+C1
+330
+BB
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDbVertex
+100
+AcDb2dVertex
+ 10
+439.017881
+ 20
+1050.818761
+ 30
+0.0
+ 42
+0.08181
+ 70
+0
+  0
+VERTEX
+  5
+C2
+330
+BB
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDbVertex
+100
+AcDb2dVertex
+ 10
+440.003949
+ 20
+1042.517015
+ 30
+0.0
+ 42
+0.080259
+ 70
+0
+  0
+VERTEX
+  5
+C3
+330
+BB
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDbVertex
+100
+AcDb2dVertex
+ 10
+443.639403
+ 20
+1034.827902
+ 30
+0.0
+ 42
+0.091839
+ 70
+0
+  0
+VERTEX
+  5
+C4
+330
+BB
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDbVertex
+100
+AcDb2dVertex
+ 10
+449.380321
+ 20
+1029.082341
+ 30
+0.0
+ 42
+0.093793
+ 70
+0
+  0
+VERTEX
+  5
+C5
+330
+BB
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDbVertex
+100
+AcDb2dVertex
+ 10
+458.722332
+ 20
+1024.959664
+ 30
+0.0
+ 42
+0.111105
+ 70
+0
+  0
+VERTEX
+  5
+C6
+330
+BB
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDbVertex
+100
+AcDb2dVertex
+ 10
+468.352642
+ 20
+1024.889765
+ 30
+0.0
+ 42
+0.110256
+ 70
+0
+  0
+VERTEX
+  5
+C7
+330
+BB
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDbVertex
+100
+AcDb2dVertex
+ 10
+477.140065
+ 20
+1028.958944
+ 30
+0.0
+ 42
+0.091234
+ 70
+0
+  0
+VERTEX
+  5
+C8
+330
+BB
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDbVertex
+100
+AcDb2dVertex
+ 10
+484.076933
+ 20
+1036.62448
+ 30
+0.0
+ 42
+0.072405
+ 70
+0
+  0
+VERTEX
+  5
+C9
+330
+BB
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDbVertex
+100
+AcDb2dVertex
+ 10
+485.813434
+ 20
+1040.630588
+ 30
+0.0
+ 42
+0.046608
+ 70
+0
+  0
+VERTEX
+  5
+CA
+330
+BB
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDbVertex
+100
+AcDb2dVertex
+ 10
+486.677875
+ 20
+1045.627145
+ 30
+0.0
+ 42
+0.044177
+ 70
+0
+  0
+VERTEX
+  5
+CB
+330
+BB
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDbVertex
+100
+AcDb2dVertex
+ 10
+486.623139
+ 20
+1051.028263
+ 30
+0.0
+ 42
+0.046153
+ 70
+0
+  0
+VERTEX
+  5
+CC
+330
+BB
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDbVertex
+100
+AcDb2dVertex
+ 10
+485.614402
+ 20
+1056.254467
+ 30
+0.0
+ 42
+0.110184
+ 70
+0
+  0
+VERTEX
+  5
+CD
+330
+BB
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDbVertex
+100
+AcDb2dVertex
+ 10
+481.398928
+ 20
+1063.92714
+ 30
+0.0
+ 42
+0.091849
+ 70
+0
+  0
+VERTEX
+  5
+CE
+330
+BB
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDbVertex
+100
+AcDb2dVertex
+ 10
+474.067221
+ 20
+1069.685003
+ 30
+0.0
+ 42
+0.091415
+ 70
+0
+  0
+VERTEX
+  5
+CF
+330
+BB
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDbVertex
+100
+AcDb2dVertex
+ 10
+465.126132
+ 20
+1072.453051
+ 30
+0.0
+ 42
+0.107742
+ 70
+0
+  0
+SEQEND
+  5
+D0
+330
+BB
+100
+AcDbEntity
+  8
+0
+  0
+POLYLINE
+  5
+D1
+330
+17
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDb2dPolyline
+ 66
+1
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+ 70
+1
+  0
+VERTEX
+  5
+D2
+330
+D1
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDbVertex
+100
+AcDb2dVertex
+ 10
+262.5
+ 20
+1025.845468
+ 30
+0.0
+ 42
+0.05887
+ 70
+0
+  0
+VERTEX
+  5
+D3
+330
+D1
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDbVertex
+100
+AcDb2dVertex
+ 10
+256.306249
+ 20
+1021.658892
+ 30
+0.0
+ 42
+0.068685
+ 70
+0
+  0
+VERTEX
+  5
+D4
+330
+D1
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDbVertex
+100
+AcDb2dVertex
+ 10
+251.618434
+ 20
+1016.331726
+ 30
+0.0
+ 42
+0.072102
+ 70
+0
+  0
+VERTEX
+  5
+D5
+330
+D1
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDbVertex
+100
+AcDb2dVertex
+ 10
+248.713419
+ 20
+1010.169632
+ 30
+0.0
+ 42
+0.075458
+ 70
+0
+  0
+VERTEX
+  5
+D6
+330
+D1
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDbVertex
+100
+AcDb2dVertex
+ 10
+247.737861
+ 20
+1003.532834
+ 30
+0.0
+ 42
+0.04991
+ 70
+0
+  0
+VERTEX
+  5
+D7
+330
+D1
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDbVertex
+100
+AcDb2dVertex
+ 10
+248.274995
+ 20
+998.407588
+ 30
+0.0
+ 42
+0.058721
+ 70
+0
+  0
+VERTEX
+  5
+D8
+330
+D1
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDbVertex
+100
+AcDb2dVertex
+ 10
+249.816415
+ 20
+993.7789
+ 30
+0.0
+ 42
+0.056974
+ 70
+0
+  0
+VERTEX
+  5
+D9
+330
+D1
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDbVertex
+100
+AcDb2dVertex
+ 10
+252.439059
+ 20
+989.526072
+ 30
+0.0
+ 42
+0.043043
+ 70
+0
+  0
+VERTEX
+  5
+DA
+330
+D1
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDbVertex
+100
+AcDb2dVertex
+ 10
+256.192313
+ 20
+985.517002
+ 30
+0.0
+ 42
+0.07377
+ 70
+0
+  0
+VERTEX
+  5
+DB
+330
+D1
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDbVertex
+100
+AcDb2dVertex
+ 10
+263.560749
+ 20
+980.636211
+ 30
+0.0
+ 42
+0.112671
+ 70
+0
+  0
+VERTEX
+  5
+DC
+330
+D1
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDbVertex
+100
+AcDb2dVertex
+ 10
+271.023688
+ 20
+979.019241
+ 30
+0.0
+ 42
+0.10266
+ 70
+0
+  0
+VERTEX
+  5
+DD
+330
+D1
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDbVertex
+100
+AcDb2dVertex
+ 10
+278.950404
+ 20
+980.755477
+ 30
+0.0
+ 42
+0.053631
+ 70
+0
+  0
+VERTEX
+  5
+DE
+330
+D1
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDbVertex
+100
+AcDb2dVertex
+ 10
+287.722838
+ 20
+985.86472
+ 30
+0.0
+ 42
+0.084075
+ 70
+0
+  0
+VERTEX
+  5
+DF
+330
+D1
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDbVertex
+100
+AcDb2dVertex
+ 10
+292.576499
+ 20
+990.885364
+ 30
+0.0
+ 42
+0.078992
+ 70
+0
+  0
+VERTEX
+  5
+E0
+330
+D1
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDbVertex
+100
+AcDb2dVertex
+ 10
+295.634682
+ 20
+997.329799
+ 30
+0.0
+ 42
+0.080864
+ 70
+0
+  0
+VERTEX
+  5
+E1
+330
+D1
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDbVertex
+100
+AcDb2dVertex
+ 10
+296.499277
+ 20
+1004.263995
+ 30
+0.0
+ 42
+0.09507
+ 70
+0
+  0
+VERTEX
+  5
+E2
+330
+D1
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDbVertex
+100
+AcDb2dVertex
+ 10
+295.012033
+ 20
+1010.705702
+ 30
+0.0
+ 42
+0.041189
+ 70
+0
+  0
+VERTEX
+  5
+E3
+330
+D1
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDbVertex
+100
+AcDb2dVertex
+ 10
+292.469664
+ 20
+1015.372731
+ 30
+0.0
+ 42
+0.035073
+ 70
+0
+  0
+VERTEX
+  5
+E4
+330
+D1
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDbVertex
+100
+AcDb2dVertex
+ 10
+289.069654
+ 20
+1019.833601
+ 30
+0.0
+ 42
+0.036396
+ 70
+0
+  0
+VERTEX
+  5
+E5
+330
+D1
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDbVertex
+100
+AcDb2dVertex
+ 10
+285.286922
+ 20
+1023.550827
+ 30
+0.0
+ 42
+0.06335
+ 70
+0
+  0
+VERTEX
+  5
+E6
+330
+D1
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDbVertex
+100
+AcDb2dVertex
+ 10
+281.60577
+ 20
+1025.948798
+ 30
+0.0
+ 42
+0.063782
+ 70
+0
+  0
+VERTEX
+  5
+E7
+330
+D1
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDbVertex
+100
+AcDb2dVertex
+ 10
+277.093382
+ 20
+1027.461445
+ 30
+0.0
+ 42
+0.050409
+ 70
+0
+  0
+VERTEX
+  5
+E8
+330
+D1
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDbVertex
+100
+AcDb2dVertex
+ 10
+271.964059
+ 20
+1027.951881
+ 30
+0.0
+ 42
+0.050736
+ 70
+0
+  0
+VERTEX
+  5
+E9
+330
+D1
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDbVertex
+100
+AcDb2dVertex
+ 10
+266.879133
+ 20
+1027.406773
+ 30
+0.0
+ 42
+0.067254
+ 70
+0
+  0
+SEQEND
+  5
+EA
+330
+D1
+100
+AcDbEntity
+  8
+0
+  0
+POLYLINE
+  5
+EB
+330
+17
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDb2dPolyline
+ 66
+1
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+ 70
+1
+  0
+VERTEX
+  5
+EC
+330
+EB
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDbVertex
+100
+AcDb2dVertex
+ 10
+408.0
+ 20
+990.321171
+ 30
+0.0
+ 42
+0.024475
+ 70
+0
+  0
+VERTEX
+  5
+ED
+330
+EB
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDbVertex
+100
+AcDb2dVertex
+ 10
+389.453783
+ 20
+987.497583
+ 30
+0.0
+ 42
+0.018797
+ 70
+0
+  0
+VERTEX
+  5
+EE
+330
+EB
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDbVertex
+100
+AcDb2dVertex
+ 10
+369.536656
+ 20
+982.67382
+ 30
+0.0
+ 42
+0.01757
+ 70
+0
+  0
+VERTEX
+  5
+EF
+330
+EB
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDbVertex
+100
+AcDb2dVertex
+ 10
+348.604271
+ 20
+975.960696
+ 30
+0.0
+ 42
+0.014912
+ 70
+0
+  0
+VERTEX
+  5
+F0
+330
+EB
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDbVertex
+100
+AcDb2dVertex
+ 10
+327.0
+ 20
+967.449168
+ 30
+0.0
+ 42
+-0.003622
+ 70
+0
+  0
+VERTEX
+  5
+F1
+330
+EB
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDbVertex
+100
+AcDb2dVertex
+ 10
+321.21756
+ 20
+965.018838
+ 30
+0.0
+ 42
+-0.004584
+ 70
+0
+  0
+VERTEX
+  5
+F2
+330
+EB
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDbVertex
+100
+AcDb2dVertex
+ 10
+315.836366
+ 20
+962.860357
+ 30
+0.0
+ 42
+-0.003647
+ 70
+0
+  0
+VERTEX
+  5
+F3
+330
+EB
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDbVertex
+100
+AcDb2dVertex
+ 10
+311.298742
+ 20
+961.126399
+ 30
+0.0
+ 42
+-0.03683
+ 70
+0
+  0
+VERTEX
+  5
+F4
+330
+EB
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDbVertex
+100
+AcDb2dVertex
+ 10
+309.357842
+ 20
+960.559691
+ 30
+0.0
+ 42
+0.099961
+ 70
+0
+  0
+VERTEX
+  5
+F5
+330
+EB
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDbVertex
+100
+AcDb2dVertex
+ 10
+300.762163
+ 20
+956.82663
+ 30
+0.0
+ 42
+0.011636
+ 70
+0
+  0
+VERTEX
+  5
+F6
+330
+EB
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDbVertex
+100
+AcDb2dVertex
+ 10
+283.762978
+ 20
+944.373645
+ 30
+0.0
+ 42
+0.014477
+ 70
+0
+  0
+VERTEX
+  5
+F7
+330
+EB
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDbVertex
+100
+AcDb2dVertex
+ 10
+265.221522
+ 20
+929.24231
+ 30
+0.0
+ 42
+0.015962
+ 70
+0
+  0
+VERTEX
+  5
+F8
+330
+EB
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDbVertex
+100
+AcDb2dVertex
+ 10
+248.198945
+ 20
+913.53159
+ 30
+0.0
+ 42
+0.012676
+ 70
+0
+  0
+VERTEX
+  5
+F9
+330
+EB
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDbVertex
+100
+AcDb2dVertex
+ 10
+227.661158
+ 20
+892.274157
+ 30
+0.0
+ 42
+0.039656
+ 70
+0
+  0
+VERTEX
+  5
+FA
+330
+EB
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDbVertex
+100
+AcDb2dVertex
+ 10
+215.426524
+ 20
+876.625324
+ 30
+0.0
+ 42
+0.037157
+ 70
+0
+  0
+VERTEX
+  5
+FB
+330
+EB
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDbVertex
+100
+AcDb2dVertex
+ 10
+205.404418
+ 20
+858.708519
+ 30
+0.0
+ 42
+0.010107
+ 70
+0
+  0
+VERTEX
+  5
+FC
+330
+EB
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDbVertex
+100
+AcDb2dVertex
+ 10
+192.296954
+ 20
+829.0
+ 30
+0.0
+ 42
+0.00428
+ 70
+0
+  0
+VERTEX
+  5
+FD
+330
+EB
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDbVertex
+100
+AcDb2dVertex
+ 10
+184.438902
+ 20
+809.704588
+ 30
+0.0
+ 42
+0.020372
+ 70
+0
+  0
+VERTEX
+  5
+FE
+330
+EB
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDbVertex
+100
+AcDb2dVertex
+ 10
+180.495845
+ 20
+798.466364
+ 30
+0.0
+ 42
+0.024805
+ 70
+0
+  0
+VERTEX
+  5
+FF
+330
+EB
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDbVertex
+100
+AcDb2dVertex
+ 10
+177.847363
+ 20
+787.967277
+ 30
+0.0
+ 42
+0.008457
+ 70
+0
+  0
+VERTEX
+  5
+100
+330
+EB
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDbVertex
+100
+AcDb2dVertex
+ 10
+175.023374
+ 20
+772.5
+ 30
+0.0
+ 42
+-0.000604
+ 70
+0
+  0
+VERTEX
+  5
+101
+330
+EB
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDbVertex
+100
+AcDb2dVertex
+ 10
+174.164587
+ 20
+767.338841
+ 30
+0.0
+ 42
+-0.000771
+ 70
+0
+  0
+VERTEX
+  5
+102
+330
+EB
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDbVertex
+100
+AcDb2dVertex
+ 10
+173.360022
+ 20
+762.584375
+ 30
+0.0
+ 42
+-0.000597
+ 70
+0
+  0
+VERTEX
+  5
+103
+330
+EB
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDbVertex
+100
+AcDb2dVertex
+ 10
+172.674484
+ 20
+758.599593
+ 30
+0.0
+ 42
+-0.006513
+ 70
+0
+  0
+VERTEX
+  5
+104
+330
+EB
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDbVertex
+100
+AcDb2dVertex
+ 10
+172.375812
+ 20
+757.0
+ 30
+0.0
+ 42
+0.041644
+ 70
+0
+  0
+VERTEX
+  5
+105
+330
+EB
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDbVertex
+100
+AcDb2dVertex
+ 10
+171.580797
+ 20
+750.0796
+ 30
+0.0
+ 42
+0.005409
+ 70
+0
+  0
+VERTEX
+  5
+106
+330
+EB
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDbVertex
+100
+AcDb2dVertex
+ 10
+171.278491
+ 20
+735.204606
+ 30
+0.0
+ 42
+0.006855
+ 70
+0
+  0
+VERTEX
+  5
+107
+330
+EB
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDbVertex
+100
+AcDb2dVertex
+ 10
+171.344895
+ 20
+719.425723
+ 30
+0.0
+ 42
+0.012344
+ 70
+0
+  0
+VERTEX
+  5
+108
+330
+EB
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDbVertex
+100
+AcDb2dVertex
+ 10
+171.895944
+ 20
+706.5
+ 30
+0.0
+ 42
+0.023946
+ 70
+0
+  0
+VERTEX
+  5
+109
+330
+EB
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDbVertex
+100
+AcDb2dVertex
+ 10
+175.107784
+ 20
+678.737116
+ 30
+0.0
+ 42
+0.028301
+ 70
+0
+  0
+VERTEX
+  5
+10A
+330
+EB
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDbVertex
+100
+AcDb2dVertex
+ 10
+180.866252
+ 20
+652.943159
+ 30
+0.0
+ 42
+0.0273
+ 70
+0
+  0
+VERTEX
+  5
+10B
+330
+EB
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDbVertex
+100
+AcDb2dVertex
+ 10
+189.705064
+ 20
+627.207263
+ 30
+0.0
+ 42
+0.019789
+ 70
+0
+  0
+VERTEX
+  5
+10C
+330
+EB
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDbVertex
+100
+AcDb2dVertex
+ 10
+202.202119
+ 20
+599.593201
+ 30
+0.0
+ 42
+0.016133
+ 70
+0
+  0
+VERTEX
+  5
+10D
+330
+EB
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDbVertex
+100
+AcDb2dVertex
+ 10
+209.348711
+ 20
+586.411985
+ 30
+0.0
+ 42
+0.017967
+ 70
+0
+  0
+VERTEX
+  5
+10E
+330
+EB
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDbVertex
+100
+AcDb2dVertex
+ 10
+217.093525
+ 20
+574.195348
+ 30
+0.0
+ 42
+0.017046
+ 70
+0
+  0
+VERTEX
+  5
+10F
+330
+EB
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDbVertex
+100
+AcDb2dVertex
+ 10
+226.055183
+ 20
+562.033267
+ 30
+0.0
+ 42
+0.012099
+ 70
+0
+  0
+VERTEX
+  5
+110
+330
+EB
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDbVertex
+100
+AcDb2dVertex
+ 10
+236.884958
+ 20
+549.0
+ 30
+0.0
+ 42
+0.018676
+ 70
+0
+  0
+VERTEX
+  5
+111
+330
+EB
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDbVertex
+100
+AcDb2dVertex
+ 10
+254.648505
+ 20
+530.117163
+ 30
+0.0
+ 42
+0.024297
+ 70
+0
+  0
+VERTEX
+  5
+112
+330
+EB
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDbVertex
+100
+AcDb2dVertex
+ 10
+272.338581
+ 20
+514.285973
+ 30
+0.0
+ 42
+0.024208
+ 70
+0
+  0
+VERTEX
+  5
+113
+330
+EB
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDbVertex
+100
+AcDb2dVertex
+ 10
+291.534414
+ 20
+500.201322
+ 30
+0.0
+ 42
+0.018324
+ 70
+0
+  0
+VERTEX
+  5
+114
+330
+EB
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDbVertex
+100
+AcDb2dVertex
+ 10
+313.843345
+ 20
+486.586152
+ 30
+0.0
+ 42
+0.018932
+ 70
+0
+  0
+VERTEX
+  5
+115
+330
+EB
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDbVertex
+100
+AcDb2dVertex
+ 10
+331.359168
+ 20
+477.612421
+ 30
+0.0
+ 42
+0.016062
+ 70
+0
+  0
+VERTEX
+  5
+116
+330
+EB
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDbVertex
+100
+AcDb2dVertex
+ 10
+350.481608
+ 20
+469.449129
+ 30
+0.0
+ 42
+0.016534
+ 70
+0
+  0
+VERTEX
+  5
+117
+330
+EB
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDbVertex
+100
+AcDb2dVertex
+ 10
+368.65931
+ 20
+463.053938
+ 30
+0.0
+ 42
+0.036268
+ 70
+0
+  0
+VERTEX
+  5
+118
+330
+EB
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDbVertex
+100
+AcDb2dVertex
+ 10
+383.0
+ 20
+459.65496
+ 30
+0.0
+ 42
+0.019444
+ 70
+0
+  0
+VERTEX
+  5
+119
+330
+EB
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDbVertex
+100
+AcDb2dVertex
+ 10
+402.268682
+ 20
+457.305473
+ 30
+0.0
+ 42
+0.013935
+ 70
+0
+  0
+VERTEX
+  5
+11A
+330
+EB
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDbVertex
+100
+AcDb2dVertex
+ 10
+423.939389
+ 20
+456.121464
+ 30
+0.0
+ 42
+0.013776
+ 70
+0
+  0
+VERTEX
+  5
+11B
+330
+EB
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDbVertex
+100
+AcDb2dVertex
+ 10
+446.008075
+ 20
+456.139917
+ 30
+0.0
+ 42
+0.017096
+ 70
+0
+  0
+VERTEX
+  5
+11C
+330
+EB
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDbVertex
+100
+AcDb2dVertex
+ 10
+466.5
+ 20
+457.423873
+ 30
+0.0
+ 42
+-0.003265
+ 70
+0
+  0
+VERTEX
+  5
+11D
+330
+EB
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDbVertex
+100
+AcDb2dVertex
+ 10
+471.91723
+ 20
+457.914024
+ 30
+0.0
+ 42
+-0.005074
+ 70
+0
+  0
+VERTEX
+  5
+11E
+330
+EB
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDbVertex
+100
+AcDb2dVertex
+ 10
+476.595727
+ 20
+458.258784
+ 30
+0.0
+ 42
+-0.001713
+ 70
+0
+  0
+VERTEX
+  5
+11F
+330
+EB
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDbVertex
+100
+AcDb2dVertex
+ 10
+480.628335
+ 20
+458.500969
+ 30
+0.0
+ 42
+-0.150279
+ 70
+0
+  0
+VERTEX
+  5
+120
+330
+EB
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDbVertex
+100
+AcDb2dVertex
+ 10
+481.208858
+ 20
+458.357818
+ 30
+0.0
+ 42
+0.175236
+ 70
+0
+  0
+VERTEX
+  5
+121
+330
+EB
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDbVertex
+100
+AcDb2dVertex
+ 10
+482.708393
+ 20
+458.064541
+ 30
+0.0
+ 42
+0.002304
+ 70
+0
+  0
+VERTEX
+  5
+122
+330
+EB
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDbVertex
+100
+AcDb2dVertex
+ 10
+492.251406
+ 20
+459.589096
+ 30
+0.0
+ 42
+0.007284
+ 70
+0
+  0
+VERTEX
+  5
+123
+330
+EB
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDbVertex
+100
+AcDb2dVertex
+ 10
+501.838774
+ 20
+461.309886
+ 30
+0.0
+ 42
+0.011505
+ 70
+0
+  0
+VERTEX
+  5
+124
+330
+EB
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDbVertex
+100
+AcDb2dVertex
+ 10
+510.0
+ 20
+463.093563
+ 30
+0.0
+ 42
+0.038742
+ 70
+0
+  0
+VERTEX
+  5
+125
+330
+EB
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDbVertex
+100
+AcDb2dVertex
+ 10
+528.454464
+ 20
+469.119717
+ 30
+0.0
+ 42
+0.016532
+ 70
+0
+  0
+VERTEX
+  5
+126
+330
+EB
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDbVertex
+100
+AcDb2dVertex
+ 10
+552.120199
+ 20
+479.862686
+ 30
+0.0
+ 42
+0.016465
+ 70
+0
+  0
+VERTEX
+  5
+127
+330
+EB
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDbVertex
+100
+AcDb2dVertex
+ 10
+576.196893
+ 20
+492.770494
+ 30
+0.0
+ 42
+0.024261
+ 70
+0
+  0
+VERTEX
+  5
+128
+330
+EB
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDbVertex
+100
+AcDb2dVertex
+ 10
+596.344659
+ 20
+505.785932
+ 30
+0.0
+ 42
+0.031109
+ 70
+0
+  0
+VERTEX
+  5
+129
+330
+EB
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDbVertex
+100
+AcDb2dVertex
+ 10
+610.872451
+ 20
+517.636871
+ 30
+0.0
+ 42
+0.012574
+ 70
+0
+  0
+VERTEX
+  5
+12A
+330
+EB
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDbVertex
+100
+AcDb2dVertex
+ 10
+629.213032
+ 20
+535.478557
+ 30
+0.0
+ 42
+0.012504
+ 70
+0
+  0
+VERTEX
+  5
+12B
+330
+EB
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDbVertex
+100
+AcDb2dVertex
+ 10
+646.545288
+ 20
+554.119583
+ 30
+0.0
+ 42
+0.033244
+ 70
+0
+  0
+VERTEX
+  5
+12C
+330
+EB
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDbVertex
+100
+AcDb2dVertex
+ 10
+657.649918
+ 20
+568.5
+ 30
+0.0
+ 42
+0.014054
+ 70
+0
+  0
+VERTEX
+  5
+12D
+330
+EB
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDbVertex
+100
+AcDb2dVertex
+ 10
+669.189581
+ 20
+586.784331
+ 30
+0.0
+ 42
+0.013209
+ 70
+0
+  0
+VERTEX
+  5
+12E
+330
+EB
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDbVertex
+100
+AcDb2dVertex
+ 10
+679.935637
+ 20
+606.065072
+ 30
+0.0
+ 42
+0.013805
+ 70
+0
+  0
+VERTEX
+  5
+12F
+330
+EB
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDbVertex
+100
+AcDb2dVertex
+ 10
+688.822864
+ 20
+624.256377
+ 30
+0.0
+ 42
+0.028559
+ 70
+0
+  0
+VERTEX
+  5
+130
+330
+EB
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDbVertex
+100
+AcDb2dVertex
+ 10
+694.536767
+ 20
+639.0
+ 30
+0.0
+ 42
+0.018317
+ 70
+0
+  0
+VERTEX
+  5
+131
+330
+EB
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDbVertex
+100
+AcDb2dVertex
+ 10
+697.94948
+ 20
+651.049459
+ 30
+0.0
+ 42
+0.010984
+ 70
+0
+  0
+VERTEX
+  5
+132
+330
+EB
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDbVertex
+100
+AcDb2dVertex
+ 10
+701.1582
+ 20
+665.575714
+ 30
+0.0
+ 42
+0.010025
+ 70
+0
+  0
+VERTEX
+  5
+133
+330
+EB
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDbVertex
+100
+AcDb2dVertex
+ 10
+704.053067
+ 20
+681.912143
+ 30
+0.0
+ 42
+0.008177
+ 70
+0
+  0
+VERTEX
+  5
+134
+330
+EB
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDbVertex
+100
+AcDb2dVertex
+ 10
+706.513274
+ 20
+699.5
+ 30
+0.0
+ 42
+0.016624
+ 70
+0
+  0
+VERTEX
+  5
+135
+330
+EB
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDbVertex
+100
+AcDb2dVertex
+ 10
+706.728612
+ 20
+701.902825
+ 30
+0.0
+ 42
+0.002333
+ 70
+0
+  0
+VERTEX
+  5
+136
+330
+EB
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDbVertex
+100
+AcDb2dVertex
+ 10
+706.984906
+ 20
+706.878125
+ 30
+0.0
+ 42
+0.002663
+ 70
+0
+  0
+VERTEX
+  5
+137
+330
+EB
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDbVertex
+100
+AcDb2dVertex
+ 10
+707.229515
+ 20
+712.772288
+ 30
+0.0
+ 42
+0.00226
+ 70
+0
+  0
+VERTEX
+  5
+138
+330
+EB
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDbVertex
+100
+AcDb2dVertex
+ 10
+707.426569
+ 20
+719.0
+ 30
+0.0
+ 42
+0.01843
+ 70
+0
+  0
+VERTEX
+  5
+139
+330
+EB
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDbVertex
+100
+AcDb2dVertex
+ 10
+707.307099
+ 20
+731.260127
+ 30
+0.0
+ 42
+0.020409
+ 70
+0
+  0
+VERTEX
+  5
+13A
+330
+EB
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDbVertex
+100
+AcDb2dVertex
+ 10
+706.272578
+ 20
+743.065034
+ 30
+0.0
+ 42
+0.017106
+ 70
+0
+  0
+VERTEX
+  5
+13B
+330
+EB
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDbVertex
+100
+AcDb2dVertex
+ 10
+704.093565
+ 20
+756.361679
+ 30
+0.0
+ 42
+0.007985
+ 70
+0
+  0
+VERTEX
+  5
+13C
+330
+EB
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDbVertex
+100
+AcDb2dVertex
+ 10
+700.408728
+ 20
+773.430988
+ 30
+0.0
+ 42
+-0.001216
+ 70
+0
+  0
+VERTEX
+  5
+13D
+330
+EB
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDbVertex
+100
+AcDb2dVertex
+ 10
+699.324035
+ 20
+778.145284
+ 30
+0.0
+ 42
+-0.001015
+ 70
+0
+  0
+VERTEX
+  5
+13E
+330
+EB
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDbVertex
+100
+AcDb2dVertex
+ 10
+698.194241
+ 20
+783.157853
+ 30
+0.0
+ 42
+-0.001024
+ 70
+0
+  0
+VERTEX
+  5
+13F
+330
+EB
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDbVertex
+100
+AcDb2dVertex
+ 10
+697.179277
+ 20
+787.74814
+ 30
+0.0
+ 42
+-0.002796
+ 70
+0
+  0
+VERTEX
+  5
+140
+330
+EB
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDbVertex
+100
+AcDb2dVertex
+ 10
+696.486268
+ 20
+791.0
+ 30
+0.0
+ 42
+0.035981
+ 70
+0
+  0
+VERTEX
+  5
+141
+330
+EB
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDbVertex
+100
+AcDb2dVertex
+ 10
+690.196573
+ 20
+813.180913
+ 30
+0.0
+ 42
+0.023079
+ 70
+0
+  0
+VERTEX
+  5
+142
+330
+EB
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDbVertex
+100
+AcDb2dVertex
+ 10
+679.908967
+ 20
+837.899027
+ 30
+0.0
+ 42
+0.02241
+ 70
+0
+  0
+VERTEX
+  5
+143
+330
+EB
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDbVertex
+100
+AcDb2dVertex
+ 10
+666.871928
+ 20
+862.616849
+ 30
+0.0
+ 42
+0.025887
+ 70
+0
+  0
+VERTEX
+  5
+144
+330
+EB
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDbVertex
+100
+AcDb2dVertex
+ 10
+652.234965
+ 20
+884.863903
+ 30
+0.0
+ 42
+0.027865
+ 70
+0
+  0
+VERTEX
+  5
+145
+330
+EB
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDbVertex
+100
+AcDb2dVertex
+ 10
+644.096098
+ 20
+894.737123
+ 30
+0.0
+ 42
+0.010682
+ 70
+0
+  0
+VERTEX
+  5
+146
+330
+EB
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDbVertex
+100
+AcDb2dVertex
+ 10
+631.750387
+ 20
+907.558891
+ 30
+0.0
+ 42
+0.010824
+ 70
+0
+  0
+VERTEX
+  5
+147
+330
+EB
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDbVertex
+100
+AcDb2dVertex
+ 10
+618.452433
+ 20
+920.230928
+ 30
+0.0
+ 42
+0.019814
+ 70
+0
+  0
+VERTEX
+  5
+148
+330
+EB
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDbVertex
+100
+AcDb2dVertex
+ 10
+607.0
+ 20
+929.877781
+ 30
+0.0
+ 42
+0.01856
+ 70
+0
+  0
+VERTEX
+  5
+149
+330
+EB
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDbVertex
+100
+AcDb2dVertex
+ 10
+590.514021
+ 20
+941.729403
+ 30
+0.0
+ 42
+0.013514
+ 70
+0
+  0
+VERTEX
+  5
+14A
+330
+EB
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDbVertex
+100
+AcDb2dVertex
+ 10
+571.373281
+ 20
+953.707029
+ 30
+0.0
+ 42
+0.01365
+ 70
+0
+  0
+VERTEX
+  5
+14B
+330
+EB
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDbVertex
+100
+AcDb2dVertex
+ 10
+551.989754
+ 20
+964.418041
+ 30
+0.0
+ 42
+0.021742
+ 70
+0
+  0
+VERTEX
+  5
+14C
+330
+EB
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDbVertex
+100
+AcDb2dVertex
+ 10
+534.808775
+ 20
+972.381968
+ 30
+0.0
+ 42
+0.026413
+ 70
+0
+  0
+VERTEX
+  5
+14D
+330
+EB
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDbVertex
+100
+AcDb2dVertex
+ 10
+521.921016
+ 20
+976.908385
+ 30
+0.0
+ 42
+0.009463
+ 70
+0
+  0
+VERTEX
+  5
+14E
+330
+EB
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDbVertex
+100
+AcDb2dVertex
+ 10
+503.129891
+ 20
+982.028567
+ 30
+0.0
+ 42
+0.009648
+ 70
+0
+  0
+VERTEX
+  5
+14F
+330
+EB
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDbVertex
+100
+AcDb2dVertex
+ 10
+483.405697
+ 20
+986.60112
+ 30
+0.0
+ 42
+0.0172
+ 70
+0
+  0
+VERTEX
+  5
+150
+330
+EB
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDbVertex
+100
+AcDb2dVertex
+ 10
+467.0
+ 20
+989.486737
+ 30
+0.0
+ 42
+0.026686
+ 70
+0
+  0
+VERTEX
+  5
+151
+330
+EB
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDbVertex
+100
+AcDb2dVertex
+ 10
+456.874395
+ 20
+990.363317
+ 30
+0.0
+ 42
+0.004714
+ 70
+0
+  0
+VERTEX
+  5
+152
+330
+EB
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDbVertex
+100
+AcDb2dVertex
+ 10
+437.804633
+ 20
+990.812857
+ 30
+0.0
+ 42
+0.004866
+ 70
+0
+  0
+VERTEX
+  5
+153
+330
+EB
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDbVertex
+100
+AcDb2dVertex
+ 10
+418.708
+ 20
+990.897092
+ 30
+0.0
+ 42
+0.024211
+ 70
+0
+  0
+SEQEND
+  5
+154
+330
+EB
+100
+AcDbEntity
+  8
+0
+  0
+POLYLINE
+  5
+155
+330
+17
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDb2dPolyline
+ 66
+1
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+ 70
+1
+  0
+VERTEX
+  5
+156
+330
+155
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDbVertex
+100
+AcDb2dVertex
+ 10
+747.0
+ 20
+666.283031
+ 30
+0.0
+ 42
+0.066191
+ 70
+0
+  0
+VERTEX
+  5
+157
+330
+155
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDbVertex
+100
+AcDb2dVertex
+ 10
+743.710038
+ 20
+664.532615
+ 30
+0.0
+ 42
+0.02457
+ 70
+0
+  0
+VERTEX
+  5
+158
+330
+155
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDbVertex
+100
+AcDb2dVertex
+ 10
+739.592636
+ 20
+661.26874
+ 30
+0.0
+ 42
+0.024817
+ 70
+0
+  0
+VERTEX
+  5
+159
+330
+155
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDbVertex
+100
+AcDb2dVertex
+ 10
+735.75965
+ 20
+657.559223
+ 30
+0.0
+ 42
+0.05557
+ 70
+0
+  0
+VERTEX
+  5
+15A
+330
+155
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDbVertex
+100
+AcDb2dVertex
+ 10
+733.339325
+ 20
+654.316042
+ 30
+0.0
+ 42
+0.027925
+ 70
+0
+  0
+VERTEX
+  5
+15B
+330
+155
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDbVertex
+100
+AcDb2dVertex
+ 10
+732.005931
+ 20
+651.718502
+ 30
+0.0
+ 42
+0.046756
+ 70
+0
+  0
+VERTEX
+  5
+15C
+330
+155
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDbVertex
+100
+AcDb2dVertex
+ 10
+731.222755
+ 20
+649.393977
+ 30
+0.0
+ 42
+0.041145
+ 70
+0
+  0
+VERTEX
+  5
+15D
+330
+155
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDbVertex
+100
+AcDb2dVertex
+ 10
+730.827218
+ 20
+646.764185
+ 30
+0.0
+ 42
+0.016762
+ 70
+0
+  0
+VERTEX
+  5
+15E
+330
+155
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDbVertex
+100
+AcDb2dVertex
+ 10
+730.705882
+ 20
+643.145926
+ 30
+0.0
+ 42
+0.065768
+ 70
+0
+  0
+VERTEX
+  5
+15F
+330
+155
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDbVertex
+100
+AcDb2dVertex
+ 10
+731.700373
+ 20
+635.618058
+ 30
+0.0
+ 42
+0.106793
+ 70
+0
+  0
+VERTEX
+  5
+160
+330
+155
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDbVertex
+100
+AcDb2dVertex
+ 10
+734.6418
+ 20
+629.90513
+ 30
+0.0
+ 42
+0.09375
+ 70
+0
+  0
+VERTEX
+  5
+161
+330
+155
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDbVertex
+100
+AcDb2dVertex
+ 10
+739.998949
+ 20
+625.433109
+ 30
+0.0
+ 42
+0.041901
+ 70
+0
+  0
+VERTEX
+  5
+162
+330
+155
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDbVertex
+100
+AcDb2dVertex
+ 10
+748.398326
+ 20
+621.632881
+ 30
+0.0
+ 42
+0.007236
+ 70
+0
+  0
+VERTEX
+  5
+163
+330
+155
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDbVertex
+100
+AcDb2dVertex
+ 10
+753.31545
+ 20
+619.966986
+ 30
+0.0
+ 42
+0.053642
+ 70
+0
+  0
+VERTEX
+  5
+164
+330
+155
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDbVertex
+100
+AcDb2dVertex
+ 10
+755.732472
+ 20
+619.464424
+ 30
+0.0
+ 42
+0.080317
+ 70
+0
+  0
+VERTEX
+  5
+165
+330
+155
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDbVertex
+100
+AcDb2dVertex
+ 10
+757.794193
+ 20
+619.593379
+ 30
+0.0
+ 42
+0.026416
+ 70
+0
+  0
+VERTEX
+  5
+166
+330
+155
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDbVertex
+100
+AcDb2dVertex
+ 10
+760.727768
+ 20
+620.422908
+ 30
+0.0
+ 42
+0.028869
+ 70
+0
+  0
+VERTEX
+  5
+167
+330
+155
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDbVertex
+100
+AcDb2dVertex
+ 10
+766.172892
+ 20
+622.636486
+ 30
+0.0
+ 42
+0.043385
+ 70
+0
+  0
+VERTEX
+  5
+168
+330
+155
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDbVertex
+100
+AcDb2dVertex
+ 10
+770.592793
+ 20
+625.229482
+ 30
+0.0
+ 42
+0.049036
+ 70
+0
+  0
+VERTEX
+  5
+169
+330
+155
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDbVertex
+100
+AcDb2dVertex
+ 10
+774.079369
+ 20
+628.258359
+ 30
+0.0
+ 42
+0.056588
+ 70
+0
+  0
+VERTEX
+  5
+16A
+330
+155
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDbVertex
+100
+AcDb2dVertex
+ 10
+776.723422
+ 20
+631.776578
+ 30
+0.0
+ 42
+0.025102
+ 70
+0
+  0
+VERTEX
+  5
+16B
+330
+155
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDbVertex
+100
+AcDb2dVertex
+ 10
+778.186719
+ 20
+634.578886
+ 30
+0.0
+ 42
+0.051803
+ 70
+0
+  0
+VERTEX
+  5
+16C
+330
+155
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDbVertex
+100
+AcDb2dVertex
+ 10
+778.98104
+ 20
+636.916779
+ 30
+0.0
+ 42
+0.044825
+ 70
+0
+  0
+VERTEX
+  5
+16D
+330
+155
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDbVertex
+100
+AcDb2dVertex
+ 10
+779.340704
+ 20
+639.576357
+ 30
+0.0
+ 42
+0.014701
+ 70
+0
+  0
+VERTEX
+  5
+16E
+330
+155
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDbVertex
+100
+AcDb2dVertex
+ 10
+779.401739
+ 20
+643.532215
+ 30
+0.0
+ 42
+0.023032
+ 70
+0
+  0
+VERTEX
+  5
+16F
+330
+155
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDbVertex
+100
+AcDb2dVertex
+ 10
+779.093779
+ 20
+648.656348
+ 30
+0.0
+ 42
+0.067528
+ 70
+0
+  0
+VERTEX
+  5
+170
+330
+155
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDbVertex
+100
+AcDb2dVertex
+ 10
+778.251732
+ 20
+652.083372
+ 30
+0.0
+ 42
+0.067194
+ 70
+0
+  0
+VERTEX
+  5
+171
+330
+155
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDbVertex
+100
+AcDb2dVertex
+ 10
+776.524444
+ 20
+655.171549
+ 30
+0.0
+ 42
+0.022642
+ 70
+0
+  0
+VERTEX
+  5
+172
+330
+155
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDbVertex
+100
+AcDb2dVertex
+ 10
+773.23568
+ 20
+659.160891
+ 30
+0.0
+ 42
+0.040462
+ 70
+0
+  0
+VERTEX
+  5
+173
+330
+155
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDbVertex
+100
+AcDb2dVertex
+ 10
+769.254643
+ 20
+662.908494
+ 30
+0.0
+ 42
+0.066644
+ 70
+0
+  0
+VERTEX
+  5
+174
+330
+155
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDbVertex
+100
+AcDb2dVertex
+ 10
+765.298826
+ 20
+665.286355
+ 30
+0.0
+ 42
+0.06605
+ 70
+0
+  0
+VERTEX
+  5
+175
+330
+155
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDbVertex
+100
+AcDb2dVertex
+ 10
+760.831098
+ 20
+666.552859
+ 30
+0.0
+ 42
+0.039007
+ 70
+0
+  0
+VERTEX
+  5
+176
+330
+155
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDbVertex
+100
+AcDb2dVertex
+ 10
+755.289838
+ 20
+666.921053
+ 30
+0.0
+ 42
+0.007313
+ 70
+0
+  0
+VERTEX
+  5
+177
+330
+155
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDbVertex
+100
+AcDb2dVertex
+ 10
+752.580149
+ 20
+666.8499
+ 30
+0.0
+ 42
+0.008984
+ 70
+0
+  0
+VERTEX
+  5
+178
+330
+155
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDbVertex
+100
+AcDb2dVertex
+ 10
+750.05389
+ 20
+666.701068
+ 30
+0.0
+ 42
+0.00768
+ 70
+0
+  0
+VERTEX
+  5
+179
+330
+155
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDbVertex
+100
+AcDb2dVertex
+ 10
+747.942888
+ 20
+666.50594
+ 30
+0.0
+ 42
+0.06239
+ 70
+0
+  0
+SEQEND
+  5
+17A
+330
+155
+100
+AcDbEntity
+  8
+0
+  0
+POLYLINE
+  5
+17B
+330
+17
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDb2dPolyline
+ 66
+1
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+ 70
+1
+  0
+VERTEX
+  5
+17C
+330
+17B
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDbVertex
+100
+AcDb2dVertex
+ 10
+127.362995
+ 20
+631.077519
+ 30
+0.0
+ 42
+0.047638
+ 70
+0
+  0
+VERTEX
+  5
+17D
+330
+17B
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDbVertex
+100
+AcDb2dVertex
+ 10
+123.104214
+ 20
+628.630895
+ 30
+0.0
+ 42
+0.033538
+ 70
+0
+  0
+VERTEX
+  5
+17E
+330
+17B
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDbVertex
+100
+AcDb2dVertex
+ 10
+118.819097
+ 20
+625.139348
+ 30
+0.0
+ 42
+0.034107
+ 70
+0
+  0
+VERTEX
+  5
+17F
+330
+17B
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDbVertex
+100
+AcDb2dVertex
+ 10
+115.185887
+ 20
+621.253819
+ 30
+0.0
+ 42
+0.065529
+ 70
+0
+  0
+VERTEX
+  5
+180
+330
+17B
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDbVertex
+100
+AcDb2dVertex
+ 10
+112.950433
+ 20
+617.630455
+ 30
+0.0
+ 42
+0.07267
+ 70
+0
+  0
+VERTEX
+  5
+181
+330
+17B
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDbVertex
+100
+AcDb2dVertex
+ 10
+111.566391
+ 20
+612.759362
+ 30
+0.0
+ 42
+0.045075
+ 70
+0
+  0
+VERTEX
+  5
+182
+330
+17B
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDbVertex
+100
+AcDb2dVertex
+ 10
+111.318299
+ 20
+606.808087
+ 30
+0.0
+ 42
+0.045639
+ 70
+0
+  0
+VERTEX
+  5
+183
+330
+17B
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDbVertex
+100
+AcDb2dVertex
+ 10
+112.122936
+ 20
+601.083408
+ 30
+0.0
+ 42
+0.093237
+ 70
+0
+  0
+VERTEX
+  5
+184
+330
+17B
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDbVertex
+100
+AcDb2dVertex
+ 10
+113.952649
+ 20
+596.950636
+ 30
+0.0
+ 42
+0.031577
+ 70
+0
+  0
+VERTEX
+  5
+185
+330
+17B
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDbVertex
+100
+AcDb2dVertex
+ 10
+118.198598
+ 20
+591.545539
+ 30
+0.0
+ 42
+0.064851
+ 70
+0
+  0
+VERTEX
+  5
+186
+330
+17B
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDbVertex
+100
+AcDb2dVertex
+ 10
+122.266106
+ 20
+588.033257
+ 30
+0.0
+ 42
+0.069845
+ 70
+0
+  0
+VERTEX
+  5
+187
+330
+17B
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDbVertex
+100
+AcDb2dVertex
+ 10
+126.890982
+ 20
+585.837311
+ 30
+0.0
+ 42
+0.042247
+ 70
+0
+  0
+VERTEX
+  5
+188
+330
+17B
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDbVertex
+100
+AcDb2dVertex
+ 10
+132.81897
+ 20
+584.515508
+ 30
+0.0
+ 42
+0.024277
+ 70
+0
+  0
+VERTEX
+  5
+189
+330
+17B
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDbVertex
+100
+AcDb2dVertex
+ 10
+135.996172
+ 20
+584.240314
+ 30
+0.0
+ 42
+0.060559
+ 70
+0
+  0
+VERTEX
+  5
+18A
+330
+17B
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDbVertex
+100
+AcDb2dVertex
+ 10
+138.315059
+ 20
+584.433494
+ 30
+0.0
+ 42
+0.050482
+ 70
+0
+  0
+VERTEX
+  5
+18B
+330
+17B
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDbVertex
+100
+AcDb2dVertex
+ 10
+140.757389
+ 20
+585.202298
+ 30
+0.0
+ 42
+0.012907
+ 70
+0
+  0
+VERTEX
+  5
+18C
+330
+17B
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDbVertex
+100
+AcDb2dVertex
+ 10
+144.526995
+ 20
+586.938675
+ 30
+0.0
+ 42
+0.039269
+ 70
+0
+  0
+VERTEX
+  5
+18D
+330
+17B
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDbVertex
+100
+AcDb2dVertex
+ 10
+150.343435
+ 20
+590.393389
+ 30
+0.0
+ 42
+0.069811
+ 70
+0
+  0
+VERTEX
+  5
+18E
+330
+17B
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDbVertex
+100
+AcDb2dVertex
+ 10
+154.397954
+ 20
+594.199884
+ 30
+0.0
+ 42
+0.074161
+ 70
+0
+  0
+VERTEX
+  5
+18F
+330
+17B
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDbVertex
+100
+AcDb2dVertex
+ 10
+157.092646
+ 20
+598.804346
+ 30
+0.0
+ 42
+0.050192
+ 70
+0
+  0
+VERTEX
+  5
+190
+330
+17B
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDbVertex
+100
+AcDb2dVertex
+ 10
+158.782612
+ 20
+604.656211
+ 30
+0.0
+ 42
+0.014404
+ 70
+0
+  0
+VERTEX
+  5
+191
+330
+17B
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDbVertex
+100
+AcDb2dVertex
+ 10
+159.261167
+ 20
+607.779572
+ 30
+0.0
+ 42
+0.021749
+ 70
+0
+  0
+VERTEX
+  5
+192
+330
+17B
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDbVertex
+100
+AcDb2dVertex
+ 10
+159.480343
+ 20
+610.522396
+ 30
+0.0
+ 42
+0.025256
+ 70
+0
+  0
+VERTEX
+  5
+193
+330
+17B
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDbVertex
+100
+AcDb2dVertex
+ 10
+159.447575
+ 20
+612.821426
+ 30
+0.0
+ 42
+0.054828
+ 70
+0
+  0
+VERTEX
+  5
+194
+330
+17B
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDbVertex
+100
+AcDb2dVertex
+ 10
+159.141714
+ 20
+614.55842
+ 30
+0.0
+ 42
+0.097458
+ 70
+0
+  0
+VERTEX
+  5
+195
+330
+17B
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDbVertex
+100
+AcDb2dVertex
+ 10
+154.305083
+ 20
+623.890868
+ 30
+0.0
+ 42
+0.105128
+ 70
+0
+  0
+VERTEX
+  5
+196
+330
+17B
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDbVertex
+100
+AcDb2dVertex
+ 10
+146.40007
+ 20
+630.400032
+ 30
+0.0
+ 42
+0.110329
+ 70
+0
+  0
+VERTEX
+  5
+197
+330
+17B
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDbVertex
+100
+AcDb2dVertex
+ 10
+136.856327
+ 20
+632.934846
+ 30
+0.0
+ 42
+0.117051
+ 70
+0
+  0
+SEQEND
+  5
+198
+330
+17B
+100
+AcDbEntity
+  8
+0
+  0
+POLYLINE
+  5
+199
+330
+17
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDb2dPolyline
+ 66
+1
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+ 70
+1
+  0
+VERTEX
+  5
+19A
+330
+199
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDbVertex
+100
+AcDb2dVertex
+ 10
+596.24312
+ 20
+465.205196
+ 30
+0.0
+ 42
+0.038434
+ 70
+0
+  0
+VERTEX
+  5
+19B
+330
+199
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDbVertex
+100
+AcDb2dVertex
+ 10
+592.665398
+ 20
+463.379802
+ 30
+0.0
+ 42
+0.066675
+ 70
+0
+  0
+VERTEX
+  5
+19C
+330
+199
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDbVertex
+100
+AcDb2dVertex
+ 10
+590.079416
+ 20
+461.281057
+ 30
+0.0
+ 42
+0.053537
+ 70
+0
+  0
+VERTEX
+  5
+19D
+330
+199
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDbVertex
+100
+AcDb2dVertex
+ 10
+587.787171
+ 20
+458.258901
+ 30
+0.0
+ 42
+0.017052
+ 70
+0
+  0
+VERTEX
+  5
+19E
+330
+199
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDbVertex
+100
+AcDb2dVertex
+ 10
+585.036974
+ 20
+453.317117
+ 30
+0.0
+ 42
+0.028591
+ 70
+0
+  0
+VERTEX
+  5
+19F
+330
+199
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDbVertex
+100
+AcDb2dVertex
+ 10
+583.014474
+ 20
+448.746102
+ 30
+0.0
+ 42
+0.056545
+ 70
+0
+  0
+VERTEX
+  5
+1A0
+330
+199
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDbVertex
+100
+AcDb2dVertex
+ 10
+582.047986
+ 20
+444.90386
+ 30
+0.0
+ 42
+0.058056
+ 70
+0
+  0
+VERTEX
+  5
+1A1
+330
+199
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDbVertex
+100
+AcDb2dVertex
+ 10
+581.979916
+ 20
+441.009612
+ 30
+0.0
+ 42
+0.031753
+ 70
+0
+  0
+VERTEX
+  5
+1A2
+330
+199
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDbVertex
+100
+AcDb2dVertex
+ 10
+582.751063
+ 20
+436.290783
+ 30
+0.0
+ 42
+0.039685
+ 70
+0
+  0
+VERTEX
+  5
+1A3
+330
+199
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDbVertex
+100
+AcDb2dVertex
+ 10
+583.99522
+ 20
+432.336097
+ 30
+0.0
+ 42
+0.061709
+ 70
+0
+  0
+VERTEX
+  5
+1A4
+330
+199
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDbVertex
+100
+AcDb2dVertex
+ 10
+585.730021
+ 20
+429.215595
+ 30
+0.0
+ 42
+0.059576
+ 70
+0
+  0
+VERTEX
+  5
+1A5
+330
+199
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDbVertex
+100
+AcDb2dVertex
+ 10
+588.22251
+ 20
+426.538279
+ 30
+0.0
+ 42
+0.034251
+ 70
+0
+  0
+VERTEX
+  5
+1A6
+330
+199
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDbVertex
+100
+AcDb2dVertex
+ 10
+591.779613
+ 20
+423.924811
+ 30
+0.0
+ 42
+0.043736
+ 70
+0
+  0
+VERTEX
+  5
+1A7
+330
+199
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDbVertex
+100
+AcDb2dVertex
+ 10
+597.946803
+ 20
+420.731661
+ 30
+0.0
+ 42
+0.066655
+ 70
+0
+  0
+VERTEX
+  5
+1A8
+330
+199
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDbVertex
+100
+AcDb2dVertex
+ 10
+603.769516
+ 20
+419.199966
+ 30
+0.0
+ 42
+0.077323
+ 70
+0
+  0
+VERTEX
+  5
+1A9
+330
+199
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDbVertex
+100
+AcDb2dVertex
+ 10
+609.115436
+ 20
+419.361596
+ 30
+0.0
+ 42
+0.089025
+ 70
+0
+  0
+VERTEX
+  5
+1AA
+330
+199
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDbVertex
+100
+AcDb2dVertex
+ 10
+613.881966
+ 20
+421.167421
+ 30
+0.0
+ 42
+0.045685
+ 70
+0
+  0
+VERTEX
+  5
+1AB
+330
+199
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDbVertex
+100
+AcDb2dVertex
+ 10
+623.344528
+ 20
+428.081734
+ 30
+0.0
+ 42
+0.111024
+ 70
+0
+  0
+VERTEX
+  5
+1AC
+330
+199
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDbVertex
+100
+AcDb2dVertex
+ 10
+628.390986
+ 20
+435.04233
+ 30
+0.0
+ 42
+0.12611
+ 70
+0
+  0
+VERTEX
+  5
+1AD
+330
+199
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDbVertex
+100
+AcDb2dVertex
+ 10
+629.621588
+ 20
+442.90394
+ 30
+0.0
+ 42
+0.068142
+ 70
+0
+  0
+VERTEX
+  5
+1AE
+330
+199
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDbVertex
+100
+AcDb2dVertex
+ 10
+627.357565
+ 20
+452.5
+ 30
+0.0
+ 42
+0.03003
+ 70
+0
+  0
+VERTEX
+  5
+1AF
+330
+199
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDbVertex
+100
+AcDb2dVertex
+ 10
+626.167261
+ 20
+455.110463
+ 30
+0.0
+ 42
+0.049433
+ 70
+0
+  0
+VERTEX
+  5
+1B0
+330
+199
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDbVertex
+100
+AcDb2dVertex
+ 10
+624.825344
+ 20
+457.129299
+ 30
+0.0
+ 42
+0.047616
+ 70
+0
+  0
+VERTEX
+  5
+1B1
+330
+199
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDbVertex
+100
+AcDb2dVertex
+ 10
+623.07579
+ 20
+458.895774
+ 30
+0.0
+ 42
+0.025657
+ 70
+0
+  0
+VERTEX
+  5
+1B2
+330
+199
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDbVertex
+100
+AcDb2dVertex
+ 10
+620.62287
+ 20
+460.736408
+ 30
+0.0
+ 42
+0.048881
+ 70
+0
+  0
+VERTEX
+  5
+1B3
+330
+199
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDbVertex
+100
+AcDb2dVertex
+ 10
+614.415402
+ 20
+464.085458
+ 30
+0.0
+ 42
+0.054
+ 70
+0
+  0
+VERTEX
+  5
+1B4
+330
+199
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDbVertex
+100
+AcDb2dVertex
+ 10
+607.877775
+ 20
+466.030549
+ 30
+0.0
+ 42
+0.058739
+ 70
+0
+  0
+VERTEX
+  5
+1B5
+330
+199
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDbVertex
+100
+AcDb2dVertex
+ 10
+601.620227
+ 20
+466.431224
+ 30
+0.0
+ 42
+0.085597
+ 70
+0
+  0
+SEQEND
+  5
+1B6
+330
+199
+100
+AcDbEntity
+  8
+0
+  0
+POLYLINE
+  5
+1B7
+330
+17
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDb2dPolyline
+ 66
+1
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+ 70
+1
+  0
+VERTEX
+  5
+1B8
+330
+1B7
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDbVertex
+100
+AcDb2dVertex
+ 10
+321.032929
+ 20
+438.187988
+ 30
+0.0
+ 42
+0.109117
+ 70
+0
+  0
+VERTEX
+  5
+1B9
+330
+1B7
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDbVertex
+100
+AcDb2dVertex
+ 10
+312.482929
+ 20
+430.95665
+ 30
+0.0
+ 42
+0.11288
+ 70
+0
+  0
+VERTEX
+  5
+1BA
+330
+1B7
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDbVertex
+100
+AcDb2dVertex
+ 10
+307.903915
+ 20
+420.881581
+ 30
+0.0
+ 42
+0.115073
+ 70
+0
+  0
+VERTEX
+  5
+1BB
+330
+1B7
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDbVertex
+100
+AcDb2dVertex
+ 10
+308.202463
+ 20
+409.974579
+ 30
+0.0
+ 42
+0.116848
+ 70
+0
+  0
+VERTEX
+  5
+1BC
+330
+1B7
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDbVertex
+100
+AcDb2dVertex
+ 10
+313.301971
+ 20
+400.394283
+ 30
+0.0
+ 42
+0.042709
+ 70
+0
+  0
+VERTEX
+  5
+1BD
+330
+1B7
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDbVertex
+100
+AcDb2dVertex
+ 10
+317.272053
+ 20
+396.593286
+ 30
+0.0
+ 42
+0.060697
+ 70
+0
+  0
+VERTEX
+  5
+1BE
+330
+1B7
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDbVertex
+100
+AcDb2dVertex
+ 10
+321.415132
+ 20
+394.012884
+ 30
+0.0
+ 42
+0.061787
+ 70
+0
+  0
+VERTEX
+  5
+1BF
+330
+1B7
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDbVertex
+100
+AcDb2dVertex
+ 10
+325.998414
+ 20
+392.532757
+ 30
+0.0
+ 42
+0.046321
+ 70
+0
+  0
+VERTEX
+  5
+1C0
+330
+1B7
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDbVertex
+100
+AcDb2dVertex
+ 10
+331.282119
+ 20
+392.021962
+ 30
+0.0
+ 42
+0.039305
+ 70
+0
+  0
+VERTEX
+  5
+1C1
+330
+1B7
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDbVertex
+100
+AcDb2dVertex
+ 10
+336.15286
+ 20
+392.386839
+ 30
+0.0
+ 42
+0.052444
+ 70
+0
+  0
+VERTEX
+  5
+1C2
+330
+1B7
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDbVertex
+100
+AcDb2dVertex
+ 10
+340.438437
+ 20
+393.518343
+ 30
+0.0
+ 42
+0.054329
+ 70
+0
+  0
+VERTEX
+  5
+1C3
+330
+1B7
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDbVertex
+100
+AcDb2dVertex
+ 10
+344.277579
+ 20
+395.475642
+ 30
+0.0
+ 42
+0.046901
+ 70
+0
+  0
+VERTEX
+  5
+1C4
+330
+1B7
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDbVertex
+100
+AcDb2dVertex
+ 10
+347.815969
+ 20
+398.300681
+ 30
+0.0
+ 42
+0.030314
+ 70
+0
+  0
+VERTEX
+  5
+1C5
+330
+1B7
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDbVertex
+100
+AcDb2dVertex
+ 10
+351.532304
+ 20
+402.348818
+ 30
+0.0
+ 42
+0.070051
+ 70
+0
+  0
+VERTEX
+  5
+1C6
+330
+1B7
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDbVertex
+100
+AcDb2dVertex
+ 10
+353.657892
+ 20
+405.877143
+ 30
+0.0
+ 42
+0.06807
+ 70
+0
+  0
+VERTEX
+  5
+1C7
+330
+1B7
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDbVertex
+100
+AcDb2dVertex
+ 10
+354.760718
+ 20
+409.918411
+ 30
+0.0
+ 42
+0.027341
+ 70
+0
+  0
+VERTEX
+  5
+1C8
+330
+1B7
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDbVertex
+100
+AcDb2dVertex
+ 10
+355.195417
+ 20
+415.641717
+ 30
+0.0
+ 42
+0.03514
+ 70
+0
+  0
+VERTEX
+  5
+1C9
+330
+1B7
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDbVertex
+100
+AcDb2dVertex
+ 10
+354.835941
+ 20
+422.955387
+ 30
+0.0
+ 42
+0.080019
+ 70
+0
+  0
+VERTEX
+  5
+1CA
+330
+1B7
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDbVertex
+100
+AcDb2dVertex
+ 10
+353.31712
+ 20
+428.255998
+ 30
+0.0
+ 42
+0.087661
+ 70
+0
+  0
+VERTEX
+  5
+1CB
+330
+1B7
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDbVertex
+100
+AcDb2dVertex
+ 10
+350.318014
+ 20
+432.514034
+ 30
+0.0
+ 42
+0.048905
+ 70
+0
+  0
+VERTEX
+  5
+1CC
+330
+1B7
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDbVertex
+100
+AcDb2dVertex
+ 10
+345.390494
+ 20
+436.536002
+ 30
+0.0
+ 42
+0.016599
+ 70
+0
+  0
+VERTEX
+  5
+1CD
+330
+1B7
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDbVertex
+100
+AcDb2dVertex
+ 10
+341.945572
+ 20
+438.665343
+ 30
+0.0
+ 42
+0.048011
+ 70
+0
+  0
+VERTEX
+  5
+1CE
+330
+1B7
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDbVertex
+100
+AcDb2dVertex
+ 10
+339.392968
+ 20
+439.819028
+ 30
+0.0
+ 42
+0.050484
+ 70
+0
+  0
+VERTEX
+  5
+1CF
+330
+1B7
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDbVertex
+100
+AcDb2dVertex
+ 10
+336.739468
+ 20
+440.433772
+ 30
+0.0
+ 42
+0.019904
+ 70
+0
+  0
+VERTEX
+  5
+1D0
+330
+1B7
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDbVertex
+100
+AcDb2dVertex
+ 10
+333.0
+ 20
+440.759827
+ 30
+0.0
+ 42
+0.017425
+ 70
+0
+  0
+VERTEX
+  5
+1D1
+330
+1B7
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDbVertex
+100
+AcDb2dVertex
+ 10
+329.291533
+ 20
+440.805531
+ 30
+0.0
+ 42
+0.047327
+ 70
+0
+  0
+VERTEX
+  5
+1D2
+330
+1B7
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDbVertex
+100
+AcDb2dVertex
+ 10
+326.68414
+ 20
+440.498784
+ 30
+0.0
+ 42
+0.048797
+ 70
+0
+  0
+VERTEX
+  5
+1D3
+330
+1B7
+100
+AcDbEntity
+  8
+01_DUONG_CAT
+100
+AcDbVertex
+100
+AcDb2dVertex
+ 10
+324.226278
+ 20
+439.713616
+ 30
+0.0
+ 42
+0.019487
+ 70
+0
+  0
+SEQEND
+  5
+1D4
+330
+1B7
+100
+AcDbEntity
+  8
+0
+  0
+POINT
+  5
+1D5
+330
+17
+100
+AcDbEntity
+  8
+03_TAM_PHOI
+100
+AcDbPoint
+ 10
+331.2522888183594
+ 20
+416.97705078125
+ 30
+0.0
+  0
+CIRCLE
+  5
+1D6
+330
+17
+100
+AcDbEntity
+  8
+03_TAM_PHOI
+100
+AcDbCircle
+ 10
+331.2522888183594
+ 20
+416.97705078125
+ 30
+0.0
+ 40
+24.812597274780273
+  0
+POINT
+  5
+1D7
+330
+17
+100
+AcDbEntity
+  8
+03_TAM_PHOI
+100
+AcDbPoint
+ 10
+605.263916015625
+ 20
+443.548583984375
+ 30
+0.0
+  0
+CIRCLE
+  5
+1D8
+330
+17
+100
+AcDbEntity
+  8
+03_TAM_PHOI
+100
+AcDbCircle
+ 10
+605.263916015625
+ 20
+443.548583984375
+ 30
+0.0
+ 40
+24.376150131225586
+  0
+POINT
+  5
+1D9
+330
+17
+100
+AcDbEntity
+  8
+03_TAM_PHOI
+100
+AcDbPoint
+ 10
+134.75714111328125
+ 20
+609.1857299804688
+ 30
+0.0
+  0
+CIRCLE
+  5
+1DA
+330
+17
+100
+AcDbEntity
+  8
+03_TAM_PHOI
+100
+AcDbCircle
+ 10
+134.75714111328125
+ 20
+609.1857299804688
+ 30
+0.0
+ 40
+24.541189193725586
+  0
+POINT
+  5
+1DB
+330
+17
+100
+AcDbEntity
+  8
+03_TAM_PHOI
+100
+AcDbPoint
+ 10
+754.5
+ 20
+644.0
+ 30
+0.0
+  0
+CIRCLE
+  5
+1DC
+330
+17
+100
+AcDbEntity
+  8
+03_TAM_PHOI
+100
+AcDbCircle
+ 10
+754.5
+ 20
+644.0
+ 30
+0.0
+ 40
+24.824481964111328
+  0
+POINT
+  5
+1DD
+330
+17
+100
+AcDbEntity
+  8
+03_TAM_PHOI
+100
+AcDbPoint
+ 10
+437.2706604003906
+ 20
+724.054443359375
+ 30
+0.0
+  0
+CIRCLE
+  5
+1DE
+330
+17
+100
+AcDbEntity
+  8
+03_TAM_PHOI
+100
+AcDbCircle
+ 10
+437.2706604003906
+ 20
+724.054443359375
+ 30
+0.0
+ 40
+270.4646301269531
+  0
+POINT
+  5
+1DF
+330
+17
+100
+AcDbEntity
+  8
+03_TAM_PHOI
+100
+AcDbPoint
+ 10
+271.5770568847656
+ 20
+1004.0560302734375
+ 30
+0.0
+  0
+CIRCLE
+  5
+1E0
+330
+17
+100
+AcDbEntity
+  8
+03_TAM_PHOI
+100
+AcDbCircle
+ 10
+271.5770568847656
+ 20
+1004.0560302734375
+ 30
+0.0
+ 40
+24.59983253479004
+  0
+POINT
+  5
+1E1
+330
+17
+100
+AcDbEntity
+  8
+03_TAM_PHOI
+100
+AcDbPoint
+ 10
+462.53125
+ 20
+1048.875
+ 30
+0.0
+  0
+CIRCLE
+  5
+1E2
+330
+17
+100
+AcDbEntity
+  8
+03_TAM_PHOI
+100
+AcDbCircle
+ 10
+462.53125
+ 20
+1048.875
+ 30
+0.0
+ 40
+24.315431594848633
+  0
+ENDSEC
+  0
+SECTION
+  2
+OBJECTS
+  0
+DICTIONARY
+  5
+A
+330
+0
+100
+AcDbDictionary
+281
+1
+  3
+ACAD_COLOR
+350
+B
+  3
+ACAD_GROUP
+350
+C
+  3
+ACAD_LAYOUT
+350
+D
+  3
+ACAD_MATERIAL
+350
+E
+  3
+ACAD_MLEADERSTYLE
+350
+F
+  3
+ACAD_MLINESTYLE
+350
+10
+  3
+ACAD_PLOTSETTINGS
+350
+11
+  3
+ACAD_PLOTSTYLENAME
+350
+12
+  3
+ACAD_SCALELIST
+350
+14
+  3
+ACAD_TABLESTYLE
+350
+15
+  3
+ACAD_VISUALSTYLE
+350
+16
+  3
+EZDXF_META
+350
+2D
+  0
+DICTIONARY
+  5
+B
+330
+A
+100
+AcDbDictionary
+281
+1
+  0
+DICTIONARY
+  5
+C
+330
+A
+100
+AcDbDictionary
+281
+1
+  0
+DICTIONARY
+  5
+D
+330
+A
+100
+AcDbDictionary
+281
+1
+  3
+Model
+350
+1A
+  3
+Layout1
+350
+1E
+  0
+DICTIONARY
+  5
+E
+330
+A
+100
+AcDbDictionary
+281
+1
+  3
+ByBlock
+350
+1F
+  3
+ByLayer
+350
+20
+  3
+Global
+350
+21
+  0
+DICTIONARY
+  5
+F
+330
+A
+100
+AcDbDictionary
+281
+1
+  3
+Standard
+350
+2C
+  0
+DICTIONARY
+  5
+10
+330
+A
+100
+AcDbDictionary
+281
+1
+  3
+Standard
+350
+22
+  0
+DICTIONARY
+  5
+11
+330
+A
+100
+AcDbDictionary
+281
+1
+  0
+ACDBDICTIONARYWDFLT
+  5
+12
+330
+A
+100
+AcDbDictionary
+281
+1
+  3
+Normal
+350
+13
+100
+AcDbDictionaryWithDefault
+340
+13
+  0
+ACDBPLACEHOLDER
+  5
+13
+330
+12
+  0
+DICTIONARY
+  5
+14
+330
+A
+100
+AcDbDictionary
+281
+1
+  0
+DICTIONARY
+  5
+15
+330
+A
+100
+AcDbDictionary
+281
+1
+  0
+DICTIONARY
+  5
+16
+330
+A
+100
+AcDbDictionary
+281
+1
+  0
+LAYOUT
+  5
+1A
+330
+D
+100
+AcDbPlotSettings
+  1
+
+  4
+A3
+  6
+
+ 40
+7.5
+ 41
+20.0
+ 42
+7.5
+ 43
+20.0
+ 44
+420.0
+ 45
+297.0
+ 46
+0.0
+ 47
+0.0
+ 48
+0.0
+ 49
+0.0
+140
+0.0
+141
+0.0
+142
+1.0
+143
+1.0
+ 70
+1024
+ 72
+1
+ 73
+0
+ 74
+5
+  7
+
+ 75
+16
+ 76
+0
+ 77
+2
+ 78
+300
+147
+1.0
+148
+0.0
+149
+0.0
+100
+AcDbLayout
+  1
+Model
+ 70
+1
+ 71
+0
+ 10
+0.0
+ 20
+0.0
+ 11
+420.0
+ 21
+297.0
+ 12
+0.0
+ 22
+0.0
+ 32
+0.0
+ 14
+1e+20
+ 24
+1e+20
+ 34
+1e+20
+ 15
+-1e+20
+ 25
+-1e+20
+ 35
+-1e+20
+146
+0.0
+ 13
+0.0
+ 23
+0.0
+ 33
+0.0
+ 16
+1.0
+ 26
+0.0
+ 36
+0.0
+ 17
+0.0
+ 27
+1.0
+ 37
+0.0
+ 76
+1
+330
+17
+  0
+LAYOUT
+  5
+1E
+330
+D
+100
+AcDbPlotSettings
+  1
+
+  4
+A3
+  6
+
+ 40
+7.5
+ 41
+20.0
+ 42
+7.5
+ 43
+20.0
+ 44
+420.0
+ 45
+297.0
+ 46
+0.0
+ 47
+0.0
+ 48
+0.0
+ 49
+0.0
+140
+0.0
+141
+0.0
+142
+1.0
+143
+1.0
+ 70
+0
+ 72
+1
+ 73
+0
+ 74
+5
+  7
+
+ 75
+16
+ 76
+0
+ 77
+2
+ 78
+300
+147
+1.0
+148
+0.0
+149
+0.0
+100
+AcDbLayout
+  1
+Layout1
+ 70
+1
+ 71
+1
+ 10
+0.0
+ 20
+0.0
+ 11
+420.0
+ 21
+297.0
+ 12
+0.0
+ 22
+0.0
+ 32
+0.0
+ 14
+1e+20
+ 24
+1e+20
+ 34
+1e+20
+ 15
+-1e+20
+ 25
+-1e+20
+ 35
+-1e+20
+146
+0.0
+ 13
+0.0
+ 23
+0.0
+ 33
+0.0
+ 16
+1.0
+ 26
+0.0
+ 36
+0.0
+ 17
+0.0
+ 27
+1.0
+ 37
+0.0
+ 76
+1
+330
+1B
+  0
+MATERIAL
+  5
+1F
+102
+{ACAD_REACTORS
+330
+E
+102
+}
+330
+E
+100
+AcDbMaterial
+  1
+ByBlock
+  2
+
+ 70
+0
+ 40
+1.0
+ 71
+1
+ 41
+1.0
+ 91
+-1023410177
+ 42
+1.0
+ 72
+1
+  3
+
+ 73
+1
+ 74
+1
+ 75
+1
+ 44
+0.5
+ 73
+0
+ 45
+1.0
+ 46
+1.0
+ 77
+1
+  4
+
+ 78
+1
+ 79
+1
+170
+1
+ 48
+1.0
+171
+1
+  6
+
+172
+1
+173
+1
+174
+1
+140
+1.0
+141
+1.0
+175
+1
+  7
+
+176
+1
+177
+1
+178
+1
+143
+1.0
+179
+1
+  8
+
+270
+1
+271
+1
+272
+1
+145
+1.0
+146
+1.0
+273
+1
+  9
+
+274
+1
+275
+1
+276
+1
+ 42
+1.0
+ 72
+1
+  3
+
+ 73
+1
+ 74
+1
+ 75
+1
+ 94
+63
+  0
+MATERIAL
+  5
+20
+102
+{ACAD_REACTORS
+330
+E
+102
+}
+330
+E
+100
+AcDbMaterial
+  1
+ByLayer
+  2
+
+ 70
+0
+ 40
+1.0
+ 71
+1
+ 41
+1.0
+ 91
+-1023410177
+ 42
+1.0
+ 72
+1
+  3
+
+ 73
+1
+ 74
+1
+ 75
+1
+ 44
+0.5
+ 73
+0
+ 45
+1.0
+ 46
+1.0
+ 77
+1
+  4
+
+ 78
+1
+ 79
+1
+170
+1
+ 48
+1.0
+171
+1
+  6
+
+172
+1
+173
+1
+174
+1
+140
+1.0
+141
+1.0
+175
+1
+  7
+
+176
+1
+177
+1
+178
+1
+143
+1.0
+179
+1
+  8
+
+270
+1
+271
+1
+272
+1
+145
+1.0
+146
+1.0
+273
+1
+  9
+
+274
+1
+275
+1
+276
+1
+ 42
+1.0
+ 72
+1
+  3
+
+ 73
+1
+ 74
+1
+ 75
+1
+ 94
+63
+  0
+MATERIAL
+  5
+21
+102
+{ACAD_REACTORS
+330
+E
+102
+}
+330
+E
+100
+AcDbMaterial
+  1
+Global
+  2
+
+ 70
+0
+ 40
+1.0
+ 71
+1
+ 41
+1.0
+ 91
+-1023410177
+ 42
+1.0
+ 72
+1
+  3
+
+ 73
+1
+ 74
+1
+ 75
+1
+ 44
+0.5
+ 73
+0
+ 45
+1.0
+ 46
+1.0
+ 77
+1
+  4
+
+ 78
+1
+ 79
+1
+170
+1
+ 48
+1.0
+171
+1
+  6
+
+172
+1
+173
+1
+174
+1
+140
+1.0
+141
+1.0
+175
+1
+  7
+
+176
+1
+177
+1
+178
+1
+143
+1.0
+179
+1
+  8
+
+270
+1
+271
+1
+272
+1
+145
+1.0
+146
+1.0
+273
+1
+  9
+
+274
+1
+275
+1
+276
+1
+ 42
+1.0
+ 72
+1
+  3
+
+ 73
+1
+ 74
+1
+ 75
+1
+ 94
+63
+  0
+MLINESTYLE
+  5
+22
+102
+{ACAD_REACTORS
+330
+10
+102
+}
+330
+10
+100
+AcDbMlineStyle
+  2
+Standard
+ 70
+0
+  3
+
+ 62
+256
+ 51
+90.0
+ 52
+90.0
+ 71
+2
+ 49
+0.5
+ 62
+256
+  6
+BYLAYER
+ 49
+-0.5
+ 62
+256
+  6
+BYLAYER
+  0
+MLEADERSTYLE
+  5
+2C
+102
+{ACAD_REACTORS
+330
+F
+102
+}
+330
+F
+100
+AcDbMLeaderStyle
+179
+2
+170
+2
+171
+1
+172
+0
+ 90
+2
+ 40
+0.0
+ 41
+0.0
+173
+1
+ 91
+-1056964608
+ 92
+-2
+290
+1
+ 42
+2.0
+291
+1
+ 43
+8.0
+  3
+Standard
+ 44
+4.0
+300
+
+342
+29
+174
+1
+175
+1
+176
+0
+178
+1
+ 93
+-1056964608
+ 45
+4.0
+292
+0
+297
+0
+ 46
+4.0
+ 94
+-1056964608
+ 47
+1.0
+ 49
+1.0
+140
+1.0
+294
+1
+141
+0.0
+177
+0
+142
+1.0
+295
+0
+296
+0
+143
+3.75
+271
+0
+272
+9
+273
+9
+  0
+DICTIONARY
+  5
+2D
+330
+A
+100
+AcDbDictionary
+280
+1
+281
+1
+  3
+CREATED_BY_EZDXF
+350
+2E
+  3
+WRITTEN_BY_EZDXF
+350
+1E5
+  0
+DICTIONARYVAR
+  5
+2E
+330
+2D
+100
+DictionaryVariables
+280
+0
+  1
+1.4.3 @ 2026-07-10T00:43:03.906918+00:00
+  0
+DICTIONARYVAR
+  5
+1E5
+330
+2D
+100
+DictionaryVariables
+280
+0
+  1
+1.4.3 @ 2026-07-10T00:43:04.023894+00:00
+  0
+ENDSEC
+  0
+EOF
